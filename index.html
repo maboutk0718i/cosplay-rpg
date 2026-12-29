@@ -1,4 +1,4 @@
-<!doctype html><html lang="ja" class="loading96"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><title>コスイベRPG 出発編 v0.10.98</title><style id="bootStyle96">
+<!doctype html><html lang="ja" class="loading96"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><title>コスイベRPG 出発編 v0.10.99</title><style id="bootStyle96">
 html.loading96,html.loading96 body{background:#000!important}
 html.loading96 main{visibility:hidden!important}
 #boot96{position:fixed;inset:0;z-index:2147483647;background:#000;color:#fff;display:grid;place-items:center;opacity:1;transition:opacity .45s ease;touch-action:none;box-sizing:border-box;font-family:monospace}
@@ -60,7 +60,7 @@ html.loading96 main{visibility:hidden!important}
 @media(max-width:390px){.battleStatus{font-size:clamp(13px,3.45vw,17px);padding:9px 10px;min-height:122px}.battleEnemies{top:16.5%;bottom:35%}.battleName{bottom:29%}.battleCommands{bottom:18%;width:43%}.battleLog{min-height:90px;font-size:clamp(15px,4vw,19px)}}
 </style><style>[hidden]{display:none!important}.battleEnemy.targeted{outline:3px solid #ffe388;border-radius:10px;filter:drop-shadow(0 0 7px #ffda69)}.battleEnemy.targeted:before{content:'▼';position:absolute;top:-26px;left:45%;color:#ffe388;font-size:24px}.battleEnemy{cursor:pointer}#battleTargetHelp{position:absolute;top:24%;left:5%;right:5%;z-index:7;background:#071321e8;border:1px solid #ffe388;padding:6px;text-align:center;font-size:12px;transform:translateY(-5px)}#nameScreen,#introScreen{background:#08101b;justify-content:flex-end;padding:18px;gap:10px}.openingPortrait{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:.9}#nameScreen>*:not(img),#introScreen>*:not(img){position:relative;z-index:1;background:#07101ce8}#nameScreen h2{font-size:17px;padding:10px}#openingText{min-height:140px;font-size:16px;padding:12px}#transformScreen{position:absolute;inset:0;z-index:11;background:#171038;overflow:hidden;display:flex;align-items:center;justify-content:center}#transformPortrait{width:100%;height:100%;object-fit:contain;transition:opacity .7s;animation:revealPortrait 2.2s ease both}#transformScreen.revealed #transformPortrait{animation:revealFinal 3s ease both}#transformCaption{position:absolute;bottom:7%;left:5%;right:5%;background:#161029ce;border:1px solid #e8d5ff;text-align:center;padding:10px;color:#fff1bf}.sparkles{pointer-events:none;position:absolute;inset:-40%;z-index:2;background:radial-gradient(circle,#fff9bb 0 2px,transparent 3px) 0 0/57px 73px,radial-gradient(circle,#ffdbff 0 1px,transparent 3px) 20px 30px/91px 87px;animation:sparkleSpin 8s linear infinite;opacity:.6}@keyframes sparkleSpin{to{transform:rotate(100deg)}}@keyframes revealPortrait{0%{filter:brightness(1)}80%{filter:brightness(2)}100%{filter:brightness(5)}}@keyframes revealFinal{0%{opacity:.2;filter:brightness(4);transform:scale(.92)}40%{opacity:1;filter:brightness(1)}100%{transform:scale(1)}} .battleEnemy.confirmed{outline:3px solid #ff4545;filter:drop-shadow(0 0 7px #ff4545)}.battleEnemy.confirmed:before{color:#ff4545}</style><style id="updateV1031">#nameScreen .openingPortrait{display:none}#introScreen .openingPortrait{opacity:0}#introScreen.introReveal .openingPortrait{animation:openingFade31 3s ease-out forwards}@keyframes openingFade31{from{opacity:0}to{opacity:.9}}#exposureNotice{position:absolute;left:8px;right:8px;bottom:10px;z-index:6;padding:10px;border:2px solid #ffd2d2;background:#300914e8;color:#fff;font-size:17px;text-align:center;pointer-events:none}#exposureNotice[hidden]{display:none!important}</style><div id="boot96" class="bootWaiting96" role="status" aria-label="ゲームを読み込み中"><div id="bootCore96" class="bootCore96"><div id="bootText96" class="bootText96">NOW LOADING...</div><div id="bootTrack96" class="bootTrack96" role="progressbar" aria-label="起動準備" aria-valuemin="0" aria-valuemax="100"><div id="bootFill96" class="bootFill96"></div></div><div id="bootPercent96" class="bootPercent96">読み込み中</div><button id="bootRetry96" class="bootRetry96" hidden>再読み込み</button></div><div id="bootCredit96" class="bootIntro96" hidden>mabox presents</div><div id="bootDisclaimer96" class="bootIntro96" hidden><p>このゲームはフィクションです。
 登場する人物・団体・施設・出来事は架空のものであり、
-実在のものとは一切関係ありません。</p></div></div>
+実在のものとは一切関係ありません。</p><button id="bootBegin99">はじめる</button></div></div>
 <script>
 (function(){
  const overlay=document.getElementById('boot96'), root=document.documentElement,
@@ -75,7 +75,7 @@ html.loading96 main{visibility:hidden!important}
  function fadeOut(card,next){card.classList.remove('show96');setTimeout(()=>{card.hidden=true;next()},750)}
  setTimeout(()=>{core.hidden=true;overlay.setAttribute('aria-label','mabox presents');fadeIn(credit);
  setTimeout(()=>fadeOut(credit,()=>{overlay.setAttribute('aria-label','フィクションに関する注意書き');fadeIn(disclaimer);
- setTimeout(()=>fadeOut(disclaimer,()=>{root.classList.remove('loading96');overlay.classList.add('bootDone96');setTimeout(()=>{overlay.hidden=true},500)}),4500)
+ document.getElementById('bootBegin99').onclick=()=>{if(disclaimer.hidden)return;document.getElementById('bootBegin99').disabled=true;disclaimer.classList.remove('show96');root.classList.remove('loading96');window.beginTitle99?.();overlay.classList.add('bootDone96');setTimeout(()=>{overlay.hidden=true;disclaimer.hidden=true},500)}
  }),2200)
  },180)
  }
@@ -92,7 +92,7 @@ html.loading96 main{visibility:hidden!important}
  window.gameBoot96={mark,finish};
 })();
 </script>
-<main><header><b>COSPLAY QUEST <small>v0.10.98</small></b><span><span id="place"></span> · <b id="money"></b></span></header><div id="view"><canvas></canvas><div id="choices"></div><div class="actions closed"><button id="act">はなす</button><button id="stats">つよさ</button><button id="equip">そうび</button><button id="items">どうぐ</button><button id="inspect">しらべる</button><button id="settings">せってい</button></div><div id="msg"></div><div id="exposureNotice" hidden></div><div id="battleScreen"><div class="battleHall"></div><div class="battleStatus" id="battleStatus"></div><div id="battleTargetHelp" hidden>ATTACK! の敵をタップで決定 ／ 別の敵をタップで選択</div><div class="battleEnemies" id="battleEnemies"></div><div class="battleName" id="battleName">やっかいカメコが あらわれた！</div><div class="battleCommands" id="battleCommands"><button data-ba="fight">たたかう</button><button data-ba="talk">はなす</button><button data-ba="shoot">さつえい</button><button data-ba="refuse">ことわる</button><button data-ba="item">どうぐ</button><button data-ba="flee">にげる</button></div><div class="battleLog" id="battleLog">やっかいカメコが あらわれた！</div><div class="battleItems" id="battleItems"></div></div><div id="transformScreen" hidden><div class="sparkles"></div><img id="transformPortrait" alt="着替え演出"><p id="transformCaption"></p></div><div id="fade"></div></div><div class="controls"><div class="pad" id="directionPad" role="group" aria-label="移動用十字パッド"><i class="padArm vertical"></i><i class="padArm horizontal"></i><i class="padArrow up"></i><i class="padArrow left"></i><i class="padArrow down"></i><i class="padArrow right"></i><i class="padCenter"></i><i class="stickKnob"></i></div><div class="utility"><button id="openCommands">コマンド</button><button id="backBtn" class="secondary">戻る</button></div></div><div id="titleScreen"><img alt="COSPLAY QUEST" style="width:100%;max-width:480px;max-height:42%;object-fit:contain;image-rendering:auto" src="graphics/asset_01.png"><div class="title-rule"></div><div class="subtitle">新人レイヤーの、はじめての冒険</div><div style="font-family:monospace;font-size:14px;color:#e8d7a5;letter-spacing:1px">Version 0.10.97</div><div class="title-buttons"><button id="start">▶ START</button><button id="continue">　continue</button></div><div class="subtitle">冒険の記録</div></div><div id="nameScreen"><img class="openingPortrait" src="graphics/opening_portrait.png" alt="普段着の主人公"><h2>主人公のコスネームを決めてください</h2><input class="name-input" id="nameInput" maxlength="6" placeholder="コスネーム（6文字まで）" autocomplete="off"><button id="nameOk">このコスネームで冒険する</button><button id="nameBack">タイトルへ</button></div><div id="introScreen"><img class="openingPortrait" src="graphics/opening_portrait.png" alt="普段着の主人公"><div class="logo" style="font-size:26px">旅立ちの朝</div><div id="openingText"></div><button id="introNext">▶ つづける</button></div></main><style id="enemyScaleV1025">
+<main><header><b>COSPLAY QUEST <small>v0.10.99</small></b><span><span id="place"></span> · <b id="money"></b></span></header><div id="view"><canvas></canvas><div id="choices"></div><div class="actions closed"><button id="act">はなす</button><button id="stats">つよさ</button><button id="equip">そうび</button><button id="items">どうぐ</button><button id="inspect">しらべる</button><button id="settings">せってい</button></div><div id="msg"></div><div id="exposureNotice" hidden></div><div id="battleScreen"><div class="battleHall"></div><div class="battleStatus" id="battleStatus"></div><div id="battleTargetHelp" hidden>ATTACK! の敵をタップで決定 ／ 別の敵をタップで選択</div><div class="battleEnemies" id="battleEnemies"></div><div class="battleName" id="battleName">やっかいカメコが あらわれた！</div><div class="battleCommands" id="battleCommands"><button data-ba="fight">たたかう</button><button data-ba="talk">はなす</button><button data-ba="shoot">さつえい</button><button data-ba="refuse">ことわる</button><button data-ba="item">どうぐ</button><button data-ba="flee">にげる</button></div><div class="battleLog" id="battleLog">やっかいカメコが あらわれた！</div><div class="battleItems" id="battleItems"></div></div><div id="transformScreen" hidden><div class="sparkles"></div><img id="transformPortrait" alt="着替え演出"><p id="transformCaption"></p></div><div id="fade"></div></div><div class="controls"><div class="pad" id="directionPad" role="group" aria-label="移動用十字パッド"><i class="padArm vertical"></i><i class="padArm horizontal"></i><i class="padArrow up"></i><i class="padArrow left"></i><i class="padArrow down"></i><i class="padArrow right"></i><i class="padCenter"></i><i class="stickKnob"></i></div><div class="utility"><button id="openCommands">コマンド</button><button id="backBtn" class="secondary">戻る</button></div></div><div id="titleScreen"><img alt="COSPLAY QUEST" style="width:100%;max-width:480px;max-height:42%;object-fit:contain;image-rendering:auto" src="graphics/asset_01.png"><div class="title-rule"></div><div class="subtitle">新人レイヤーの、はじめての冒険</div><div style="font-family:monospace;font-size:14px;color:#e8d7a5;letter-spacing:1px">Version 0.10.99</div><div class="title-buttons"><button id="start">▶ START</button><button id="continue">　continue</button></div><div class="subtitle">冒険の記録</div></div><div id="nameScreen"><img class="openingPortrait" src="graphics/opening_portrait.png" alt="普段着の主人公"><h2>主人公のコスネームを決めてください</h2><input class="name-input" id="nameInput" maxlength="6" placeholder="コスネーム（6文字まで）" autocomplete="off"><button id="nameOk">このコスネームで冒険する</button><button id="nameBack">タイトルへ</button></div><div id="introScreen"><img class="openingPortrait" src="graphics/opening_portrait.png" alt="普段着の主人公"><div class="logo" style="font-size:26px">旅立ちの朝</div><div id="openingText"></div><button id="introNext">▶ つづける</button></div></main><style id="enemyScaleV1025">
 /* 敵表示領域を下へ移動。上ステータスと下UIの間に収める */
 .battleEnemies{left:1%!important;right:1%!important;top:19%!important;bottom:29%!important;gap:6px!important;align-items:flex-end!important;justify-content:center!important}
 .battleEnemy{flex:none!important;max-height:100%!important}
@@ -359,9 +359,9 @@ var fieldCamera86;function draw(){const m=scenes[state.scene],vw=cv.width,vh=cv.
 function fit(){const v=window.visualViewport;const main=document.querySelector('main');main.style.width=(v?v.width:innerWidth)+'px';main.style.height=(v?v.height:innerHeight)+'px';main.style.left=(v?v.offsetLeft:0)+'px';main.style.top=(v?v.offsetTop:0)+'px';const r=document.querySelector('#view').getBoundingClientRect();cv.width=Math.max(1,Math.floor(r.width-4));cv.height=Math.max(1,Math.floor(r.height-4));draw()}function frame(t){animClock=t;updateNpcs(t);updateTraffic(t);if(walking){phase=Math.min(1,(t-walking.start)/180);rx=walking.x+(walking.tx-walking.x)*phase;ry=walking.y+(walking.ty-walking.y)*phase;if(phase===1){lastStep66={scene:state.scene,x:walking.x,y:walking.y,tx:walking.tx,ty:walking.ty};state.x=walking.tx;state.y=walking.ty;walking=null;outdoorCostumeStep();if(mode==='game'){maybeEncounter();if(mode==='game')portals()}}}else{rx=state.x;ry=state.y}if(transition){const elapsed=t-transition.start;document.querySelector('#fade').style.opacity=elapsed<220?elapsed/220:Math.max(0,1-(elapsed-400)/250);if(elapsed>=220&&!transition.switched){state.scene=transition.scene;musicTrackOverride='';syncBgm();state.x=transition.x;state.y=transition.y;rx=state.x;ry=state.y;state.dir=state.scene==='hall2'?'up':'down';portalLock=state.scene+':'+state.x+','+state.y;say(transition.message);transition.switched=true}if(elapsed>=650){transition=null;document.querySelector('#fade').style.opacity=0}}if(!walking&&held&&!transition)move(held);draw();requestAnimationFrame(frame)}
 let audio=null,musicOn=true,timer=null,currentTrack='',musicTrackOverride='';
 const bgmFiles={title:'music/title_v80.mp3?v=80',field:'music/field.mp3?v=71',venue:'music/venue_v75.mp3?v=75',tower:'music/tower.mp3?v=79',battle:'music/battle.mp3',result:'music/Result.mp3',twinAfter89:'music/Iron_Will_of_the_Sovereign.mp3',kurapyuka89:'music/Siege_of_the_Obsidian_Throne.mp3'};
-const bgm=new Audio();bgm.loop=true;bgm.preload='auto';bgm.volume=.08;
+const bgm=new Audio();bgm.loop=true;bgm.preload='auto';bgm.volume=.08;bgm.src=bgmFiles.title;
 function desiredBgmTrack(){if(musicTrackOverride)return musicTrackOverride;if(mode==='title'||mode==='name'||mode==='intro')return 'title';if(mode==='battle')return battle?.boss77?'kurapyuka89':'battle';if(['hall','hall2','rooftop'].includes(state.scene))return 'venue';if(['tower','towerInner','towerMid','towerUpper','towerBoss'].includes(state.scene))return 'tower';return 'field'}
-function syncBgm(force=false){if(battle?.levelSequence88||!musicOn){bgm.pause();return}const track=desiredBgmTrack();if(force||currentTrack!==track){currentTrack=track;bgm.pause();bgm.src=bgmFiles[track];bgm.loop=true;bgm.currentTime=0}const play=bgm.play();if(play&&play.catch)play.catch(()=>{})}
+function syncBgm(force=false){if(document.documentElement.classList.contains('loading96')){bgm.pause();return}if(battle?.levelSequence88||!musicOn){bgm.pause();return}const track=desiredBgmTrack();if(force||currentTrack!==track){currentTrack=track;bgm.pause();bgm.src=bgmFiles[track];bgm.loop=true;bgm.currentTime=0}const play=bgm.play();if(play&&play.catch)play.catch(()=>{})}
 function setBgmOverride(track=''){musicTrackOverride=track;syncBgm(true)}
 function tone(n,time,len,type,vol){if(!n)return;vol=Math.min(1,vol*4.2);const o=audio.createOscillator(),g=audio.createGain();o.type=type;o.frequency.value=440*2**((n-69)/12);g.gain.setValueAtTime(0,time);g.gain.linearRampToValueAtTime(vol,time+.015);g.gain.exponentialRampToValueAtTime(.001,time+len);o.connect(g);g.connect(audio.destination);o.start(time);o.stop(time+len+.02)}
 function battleSfx(kind){if(!sfxOn)return;try{if(!audio)audio=new(window.AudioContext||window.webkitAudioContext)();audio.resume();const n=audio.currentTime;if(kind==='hit'){tone(72,n,.06,'square',.08);tone(48,n+.05,.11,'sawtooth',.06)}else if(kind==='flee'){stepSound()}else if(kind==='win'){tone(72,n,.12,'triangle',.06);tone(76,n+.12,.12,'triangle',.06);tone(79,n+.24,.2,'triangle',.07)}else if(kind==='encounter'){tone(55,n,.08,'sawtooth',.07);tone(67,n+.09,.1,'square',.05)}else if(kind==='enemyWindup'){tone(67,n,.07,'square',.045);tone(74,n+.075,.08,'square',.04);tone(79,n+.15,.09,'triangle',.04)}else if(kind==='playerHit'){tone(45,n,.05,'sawtooth',.10);tone(38,n+.045,.12,'square',.07)}}catch(e){}}
@@ -2313,7 +2313,7 @@ function maboAct90(){
  return false
 }
 const fieldAct90=act;act=function(){if(!maboAct90())fieldAct90()};
-const portal90=portals;portals=function(){if(roomReady90()&&!state.maboDefeated90&&!maboIntro90&&[13,14].includes(state.x)&&state.y===10&&state.dir==='up'){maboChallenge90();return}return portal90()};
+const portal90=portals;portals=function(){return portal90()};
 function maboChallenge90(){
  if(maboIntro90||state.maboDefeated90||!roomReady90())return;
  maboIntro90=true;held=null;
@@ -2322,10 +2322,10 @@ function maboChallenge90(){
 function riseMabo90(){
  hideMessage();held=null;walking=null;mode='maboRise90';const start=performance.now();
  function tick(t){if(mode!=='maboRise90')return;const e=t-start;
-  maboPose90=e<500?'rising':'standing';maboWalk90=e<550?0:Math.min(3,Math.floor((e-550)/320)+Math.min(1,((e-550)%320)/320));
+  maboPose90=e<900?'rising':'standing';maboWalk90=0;
   boss90.y=6+maboWalk90;draw();
   if(e<1550){requestAnimationFrame(tick);return}
-  maboWalk90=3;boss90.y=9;mode='game';
+  maboWalk90=0;boss90.y=6;mode='game';
   speak44(['魔王マーボ「カメコ界の頂点に立つ者の力、その身をもって思い知るがいい！！」'],startMabo90)
  }
  requestAnimationFrame(tick)
@@ -3005,7 +3005,7 @@ const visual93=document.createElement('style');visual93.textContent=`
 `;document.head.append(visual93);
 
 // v0.10.94 – prologue, accessibility fixes and boss polish.
-// v0.10.98: restore ordinary pre-event travel. Retain rest-area interaction only.
+// v0.10.99: restore ordinary pre-event travel. Retain rest-area interaction only.
 const draw94=draw;
 draw=function(){draw94();if(mode==='game'&&atRest94()){routeBox49.hidden=false;routeBox49.textContent='タップ → しらべる／はなす で休憩'}};
 function atRest94(){return state.scene==='hall'&&state.x>=21&&state.x<=39&&state.y>=30&&state.y<=31}
@@ -3148,7 +3148,7 @@ const style94=document.createElement('style');style94.textContent=`
 @keyframes ascendMabo94{0%{opacity:0;transform:translateY(6%)}20%,45%{opacity:1;transform:translateY(0)}75%{opacity:.78;transform:translateY(-12%);filter:brightness(1.8)}100%{opacity:0;transform:translateY(-24%);filter:brightness(3)}}
 `;document.head.append(style94);
 
-// v0.10.98 – warden, real key and action separation, unified message/status and battle commands.
+// v0.10.99 – warden, real key and action separation, unified message/status and battle commands.
 let inspectChest98=false;
 function enemyCause98(b,i){return b.stunCause98?.[i]||(b.excitement55?.[i]?'こうふん':b.euphoria?.[i]?'うちょうてん':'むちゅう')}
 function enemySkip98(b,i){const reason=enemyCause98(b,i);return ENEMIES[b.types[i]].name+'は、'+(reason==='こうふん'?'こうふんして':reason+'で')+'うごけない！'}
@@ -3233,6 +3233,218 @@ function maboSkill98(label,kind){const b=battle,fx=document.createElement('div')
 transformMabo90=function(b){if(battle!==b||b.transforming93)return;b.transforming93=true;bgm.pause();const screen=document.querySelector('#battleScreen'),fx=document.createElement('div');fx.className='fx98';fx.style.background='#140c20';const im=document.createElement('img');im.className='phase98';im.src=ENEMIES.mabo90.img;fx.append(im);const a=document.createElement('div');a.className='maboAura98';fx.append(a);const flash=document.createElement('div');flash.className='phaseveil98';fx.append(flash);for(let i=0;i<48;i++){const p=document.createElement('i');p.className='particle98';p.style.left=(i*37%96)+'%';p.style.animationDelay=(i%16*.24)+'s';fx.append(p)}screen.append(fx);effectSE93('transform');
  setTimeout(()=>{if(battle!==b){fx.remove();return}b.phase90=2;b.types=['maboDemon90'];b.maxHp=MABO_DEBUG90?65:260;b.hp=[b.maxHp];b.enemyMp=[32];b.stun=[0];b.stunCause98=[null];b.euphoria=[false];b.excitement55=[false];b.playerStun=0;b.playerSkipping44=false;b.playerConfused54=false;b.playerStunLine75='';b.turn90=0;b.charging90=false;delete b.layout97;delete b.size90;delete b.spriteSize88;im.src=ENEMIES.maboDemon90.img;renderBattle();fxSound40('thunder')},3200);
  setTimeout(()=>{fx.remove();if(battle!==b)return;b.transforming93=false;syncBgm(true);battleSay('魔神マーボが あらわれた！',()=>{if(battle===b){b.busy=false;renderBattle()}})},6000)};
+
+// v0.10.99: distinct field actions, traffic lanes, new event booths and optional stage.
+const STAGE_ENABLED99=true;
+const homeChest99=chests91.find(t=>t.id==='home_0');if(homeChest99){homeChest99.x=12;homeChest99.y=6}
+solids.home=[];
+collisionPixels.home=[[32,32,96,128],[160,32,96,88],[320,32,126,128],[165,174,105,68],[345,300,89,27]];
+// Correct the clerk's layer at the point where the register counter begins.
+const person99=drawPerson;
+drawPerson=function(n){
+ if(n.role==='shop'&&state.scene==='shop'){
+  c.save();c.beginPath();c.rect(72,0,184,88);c.clip();c.translate(-14,28);
+  person99(n);c.restore();R(104,74,38,20,'#4b5962');R(109,78,28,10,'#9fc0c2');R(181,76,34,18,'#4b5962');R(186,80,24,8,'#b9cbd0');return;
+ }
+ return person99(n);
+};
+// Remove old oversized home sign from overlay, actual sign is on the floor above the entrance.
+const sign99=sign51;sign51=function(x,y,label,w=96){if(state.scene==='home'&&label==='玄関')return;return sign99(x,y,label,w)};
+const home99=home;home=function(){home99();
+ R(198,326,84,58,'#7c6950');
+ R(205,330,70,54,'#49362b');R(209,333,62,51,'#b39875');R(213,337,54,47,'#876344');
+ R(217,341,46,35,'#ac8660');R(221,344,38,28,'#93704e');R(260,358,4,5,'#e7ce83');R(202,379,76,5,'#4e4035');
+ sign99(201,304,'玄関',78);
+};
+// Traffic: distinct left-hand lanes, car-following, and a per-intersection reservation.
+let trafficScene99='',trafficSerial99=0;
+const trafficGap99=18;
+const axisPos99=v=>v.axis==='h'?v.x:v.y;
+const axisSize99=v=>v.axis==='h'?v.w:v.h;
+const front99=v=>v.dir*(axisPos99(v)+(v.dir>0?axisSize99(v):0));
+const rear99=v=>front99(v)-axisSize99(v);
+function intersections99(roads){const vert=roads.find(r=>r.axis==='v');return roads.filter(r=>r.axis==='h').map(r=>({x:vert.x,y:r.y,w:vert.w,h:r.h}))}
+function extent99(v,r){const a=v.axis==='h'?r.x:r.y,b=a+(v.axis==='h'?r.w:r.h);return v.dir>0?[a,b]:[-b,-a]}
+function lane99(a,b){return a.axis===b.axis&&a.dir===b.dir&&a.lane===b.lane}
+spawnTraffic=function(t){
+ const roads=trafficRoads();if(!roads.length||mode!=='game'||!carFrames68||traffic.length>=6||t-trafficLast<1050)return;
+ trafficLast=t;
+ const candidates=[];for(const road of roads)for(const dir of [-1,1]){
+  const img=Math.floor(Math.random()*5),f=carFrames68[img][road.axis==='h'?0:1];
+  const sc=Math.min((road.axis==='h'?132:36)/f[2],(road.axis==='h'?36:132)/f[3]),w=f[2]*sc,h=f[3]*sc;
+  const lane=road.axis==='h'?road.y:road.x;
+  const x=road.axis==='h'?(dir>0?-w-40:road.w+40):road.x+(dir>0?60:20)-w/2;
+  const y=road.axis==='v'?(dir>0?-h-40:road.h+40):road.y+(dir>0?20:60)-h/2;
+  const v={axis:road.axis,img,x,y,w,h,dir,lane,speed:.13728+Math.random()*.029952,last:t,serial:trafficSerial99++,sized69:true};
+  if(!traffic.some(q=>lane99(v,q)&&rear99(q)-front99(v)<trafficGap99))candidates.push(v)
+ }
+ if(candidates.length)traffic.push(candidates[Math.floor(Math.random()*candidates.length)]);
+};
+function moveTraffic99(t,roads){
+ const cross=intersections99(roads);
+ // Actual occupants reserve their direction until the rear has cleared.
+ const locks=cross.map(r=>traffic.find(v=>{const [a,b]=extent99(v,r);return front99(v)>a&&rear99(v)<b})?.axis||null);
+ const ordered=traffic.slice().sort((a,b)=>front99(b)-front99(a)||a.serial-b.serial);
+ for(const v of ordered){
+  let step=v.speed*Math.min(40,Math.max(0,t-v.last||0));v.last=t;
+  for(const q of traffic)if(q!==v&&lane99(v,q)&&front99(q)>front99(v)){step=Math.min(step,Math.max(0,rear99(q)-front99(v)-trafficGap99))}
+  for(let i=0;i<cross.length;i++){
+   const [a,b]=extent99(v,cross[i]);if(rear99(v)>=b||front99(v)+step<=a)continue;
+   if(front99(v)<=a&&locks[i]&&locks[i]!==v.axis){step=Math.min(step,Math.max(0,a-front99(v)));continue}
+   if(front99(v)+step>a&&rear99(v)<b)locks[i]=v.axis;
+  }
+  if(v.axis==='h')v.x+=v.dir*step;else v.y+=v.dir*step;
+ }
+}
+updateTraffic=function(t){
+ const roads=trafficRoads();if(trafficScene99!==state.scene){traffic=[];trafficScene99=state.scene;trafficLast=t-1050}
+ if(!roads.length){traffic=[];return}
+ spawnTraffic(t);moveTraffic99(t,roads);
+ const m=scenes[state.scene];traffic=traffic.filter(v=>v.x+v.w>-60&&v.x<m.w*T+60&&v.y+v.h>-60&&v.y<m.h*T+60);
+ const px=rx*T+8,py=ry*T+22,pw=16,ph=8,footOnRoad=roads.some(r=>px+pw/2>=r.x&&px+pw/2<r.x+r.w&&py+ph/2>=r.y&&py+ph/2<r.y+r.h);
+ for(const v of traffic){const touching=footOnRoad&&px<v.x+v.w&&px+pw>v.x&&py<v.y+v.h&&py+ph>v.y;
+  if(!touching)v.contactHit=false;
+  if(mode==='game'&&!transition&&touching&&!v.contactHit&&t>trafficInvincibleUntil){v.contactHit=true;trafficInvincibleUntil=t+1200;const hp=state.hp;state.hp=Math.max(0,hp-40);if(!state.hp){defeat91();break}say('車にぶつかった！ HPが '+(hp-state.hp)+' 減った。');document.querySelector('#view').animate([{boxShadow:'inset 0 0 0 999px #ff303055'},{boxShadow:'inset 0 0 0 0 transparent'}],{duration:400});battleSfx('playerHit');break}
+ }
+};
+// Shops on the existing floors; preserve every old coordinate and extend downwards only.
+scenes.hall2.h=42;scenes.rooftop.h=31;
+const newGoods99={
+ sword99:{...itemDefs.cosplaySword,name:'精巧な聖騎士の剣',price:4200,value:34},
+ blade99:{...itemDefs.cosplaySword,name:'極光のコスプレ大剣',price:6200,value:43},
+ charm99:{...itemDefs.choker,name:'守護のチェーン',price:2600,value:9},
+ armor99:{...itemDefs.choker,name:'王者のチョーカー',price:4200,value:14}
+};
+Object.assign(itemDefs,newGoods99);
+Object.assign(merchShops,{
+ upperWeapon99:{title:'手作り武器サークル',intro:'造形にこだわった一点ものの武器だよ！',items:['sword99']},
+ upperGuard99:{title:'装飾造形サークル',intro:'衣装に合わせた頑丈な小道具をどうぞ！',items:['charm99','wristband','necklace3']},
+ upperBooks99:{title:'創作同人誌・写真集',intro:'新刊と写真集、戦闘でも役立つよ！',items:['curse91','doujin91']},
+ roofWeapon99:{title:'伝説の造形サークル',intro:'最高級の造形武器を持っていきな！',items:['blade99','armor99']},
+ roofGoods99:{title:'推しグッズ専門サークル',intro:'とっておきのグッズで冒険を応援するよ！',items:['bag','necklace12']},
+ roofHeal99:{title:'屋上・飲食補給ブース',intro:'塔へ向かう前に腹ごしらえを！',items:['bento','energy','coffee','onigiri']}
+});
+const booths99={hall2:[[6,36,'武器造形','upperWeapon99',8,5],[18,36,'装飾グッズ','upperGuard99',9,5],[30,36,'同人誌・写真集','upperBooks99',10,6]],rooftop:[[5,26,'造形武器','roofWeapon99',8,5],[16,26,'推しグッズ','roofGoods99',9,5],[27,26,'飲食・回復','roofHeal99',10,5]]};
+for(const [scene,booths] of Object.entries(booths99))for(const [x,y,label,role,kind,art] of booths){
+ people[scene].push({x:x+2,y:y+2,kind,role,stationary49:true});
+ collisionPixels[scene].push([x*T,y*T,160,62]);
+}
+function marketBooths99(scene){for(const [x,y,label,role,kind,art]of booths99[scene]){
+ const a=x*T,b=y*T;R(a+6,b+65,158,9,'#aaa89a');interior(art,a,b-26,160,90);sign99(a+4,b-36,label,152);
+ for(let k=0;k<3;k++){R(a+14+k*21,b+54,18,12,['#8e7098','#72929c','#b69373'][k]);R(a+15+k*21,b+55,16,2,'#e5dccd')}
+ R(a+117,b+45,29,13,'#f5f0db');text('見本',a+131,b+55,'#49515a',8)
+}}
+const hall299=hall2;hall2=function(){hall299();for(let y=1056;y<1312;y+=16){R(32,y,1344,16,y%32?'#c6a27b':'#ceb08b');for(let x=32+(y%32?48:0);x<1376;x+=128)R(x,y,1,15,'#ad8862')}R(0,1056,32,288,'#293e4a');R(1376,1056,32,288,'#293e4a');R(0,1312,1408,32,'#293e4a');sign99(620,1064,'同人即売ブース ↓',168);marketBooths99('hall2')};
+const roof99=rooftop70;rooftop70=function(){roof99();for(let y=784;y<960;y+=16)for(let x=24;x<1256;x+=32){R(x,y,32,16,'#bdc6c0');R(x+1,y+1,30,1,'#c9d0ce');R(x+31,y,1,16,'#7c8b8d')}R(0,784,24,208,'#657a82');R(1256,784,24,208,'#657a82');R(0,960,1280,32,'#a4d8ed');railing70(0,960,1280);marketBooths99('rooftop')};
+route49.hall2='左上：3階へ ／ 下：同人即売ブース';route49.rooftop='右：展望塔へ ／ 下：屋上即売ブース';
+hints.hall2='下側に同人即売ブース。右端のエスカレーターで1階、左上から屋上へ。';
+hints.rooftop='屋上南側の即売ブースで装備を整え、右の展望塔へ。';
+people.hall2[0].line='メカニックレイヤー「{name}さん、ようこそ2階へ！ 下の同人即売ブースには手作りの造形武器もあるよ！」';
+const equipment99=drawEquipment45;
+drawEquipment45=function(px,py,behind){const id=state.equipment?.weapon;if(id==='sword99'||id==='blade99'){state.equipment.weapon='cosplaySword';try{equipment99(px,py,behind)}finally{state.equipment.weapon=id}}else equipment99(px,py,behind)};
+// Independent action dispatch; only dialogue triggers NPCs. The movement portals remain unchanged.
+function actionReady99(){return fieldReady92()&&!dialog&&!typeBusy&&!document.querySelector('#msg').classList.contains('visible')}
+function nearestPerson99(){const ds={up:[0,-1],down:[0,1],left:[-1,0],right:[1,0]}[state.dir]||[0,1];
+ return (people[state.scene]||[]).filter(n=>!['door','lever'].includes(n.story77)&&n.role!=='mabo90'&&n.role!=='warden98'&&near(n.x,n.y)).sort((a,b)=>((b.x-state.x)*ds[0]+(b.y-state.y)*ds[1])-((a.x-state.x)*ds[0]+(a.y-state.y)*ds[1]))[0]}
+function talk99(){
+ if(!actionReady99())return;held=null;startMusic();
+ if(nearWarden98()){wardenIntro98();return}
+ if(state.scene==='towerBoss'&&maboAct90())return;
+ if(state.scene==='rooftop'&&nearGuard86()){const n=nearGuard86();speakingNpc63=n;speak44([guardText86(n)]);return}
+ if(state.scene==='shop'&&state.y===3&&state.x>=2&&state.x<=7 || state.scene==='shop'&&state.y===4&&state.x>=3&&state.x<=6){shopMenu();return}
+ if(state.scene==='venue'&&state.y===5&&state.x>=2&&state.x<=8){reception();return}
+ const n=nearestPerson99();if(!n){say('しかし、だれもいなかった。');return}
+ speakingNpc63=n;n.walk=null;n.nextMove=performance.now()+4000;
+ if(n.story77==='sister'){if(state.prisonOpen98&&!state.sisterRescued)rescueSister98();else say(state.sisterRescued?'クラピュカレイヤー「本当にありがとう。どうか、兄たちにも無事だと伝えてください。」':n.line);return}
+ if(n.story77==='boss'){if(!state.midBossDefeated)speak44(['「クラピュカ……オパンティーヌ……」','レイヤーの姿が、不気味にゆがみ始めた……。'],transformBoss77);else say('しかし、だれもいなかった。');return}
+ if(n.role==='shop'){shopMenu();return}if(n.role==='reception'){reception();return}
+ if(merchShops[n.role]){merchMenu(n.role);return}
+ say(n.line||'しかし、だれもいなかった。')
+}
+function atStage99(){return STAGE_ENABLED99&&state.scene==='hall'&&state.x>=24&&state.x<=34&&state.y>=6&&state.y<=8}
+function inspect99(){
+ if(!actionReady99())return;
+ held=null;startMusic();
+ const chest=nearestChest92();if(chest){inspectChest98=true;try{openChest91(chest)}finally{inspectChest98=false}return}
+ if(atPrison98()&&!state.prisonOpen98&&!state.sisterRescued){say('鉄格子には鍵がかかっている。正面で「どうぐ」から鍵を使おう。');return}
+ if(sealApproach92()){animateSeal91();return}
+ if(state.scene==='towerMid'&&near(door84.x,door84.y)&&!state.midDoorOpen){say('扉の正面からしらべよう。');return}
+ if(atStage99()){stageMenu99();return}
+ if(atPhoto91()){photoMenu91();return}
+ if(atRest94()){rest94();return}
+ if(state.scene==='dressing'&&lockerApproach83(state.x,state.y)){if(state.costume)say('衣装はもう着替えている。');else startTransformation();return}
+ if(examineEntrance83())return;
+ if(state.scene==='home'){
+  if(state.x>=9&&state.x<=13&&state.y<=6){say('衣装とウィッグ、小道具。忘れ物はない！');return}
+  if(state.x>=4&&state.x<=8&&state.y<=4){say('机の上にはイベントの案内がある。');return}
+  if(state.x>=4&&state.x<=9&&state.y>=5&&state.y<=7){say('テーブルには同人誌が置いてある。');return}
+  if(state.y>=9&&state.x>=6&&state.x<=8){say('玄関だ。下へ進むと外に出られる。');return}
+ }
+ if(contactAt(state.scene,state.x,state.y)){say('通路だ。先へ進もう。');return}
+ if(state.scene==='towerBoss'&&state.y<=10&&[12,13,14,15].includes(state.x)){say('豪華な玉座だ。');return}
+ say('とくに なにも なかった。')
+}
+act=talk99;
+document.querySelector('#act').onclick=()=>{if(!actionReady99())return;commandBeep();toggleCommandPanel(false);talk99()};
+document.querySelector('#inspect').onclick=()=>{if(!actionReady99())return;commandBeep();toggleCommandPanel(false);inspect99()};
+const draw99=draw;draw=function(){draw99();if(mode==='game'&&atStage99()){routeBox49.hidden=false;routeBox49.textContent='ステージ大会：しらべる で参加'}else if(mode==='game'&&atRest94()){routeBox49.hidden=false;routeBox49.textContent='しらべる で休憩'}};
+// Stage challenge: three skill-based timing rounds, optional, never affects progression.
+const stage99=document.createElement('div');stage99.id='stage99';stage99.hidden=true;
+stage99.innerHTML='<div class="stage99art"><canvas id="stage99hero"></canvas><div class="stage99spot"></div><div class="stage99crowd">✦　✦　✦　✦　✦</div></div><div class="stage99panel"><h2>コスプレ・ステージ大会</h2><div id="stage99status"></div><div class="stage99meter"><div id="stage99zone"></div><i id="stage99cursor"></i></div><button id="stage99pose">ポーズ！</button><button id="stage99exit">退出する</button></div>';
+document.querySelector('#view').append(stage99);
+const css99=document.createElement('style');css99.textContent=`
+#boot96 #bootDisclaimer96{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:32px}
+#bootBegin99{padding:14px 42px;min-height:48px;font-size:20px;background:#151515;border:1px solid #e4d6ac;color:#fff;touch-action:manipulation}
+#stage99{position:absolute;inset:0;background:#140e24;z-index:21;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;color:#fff}
+#stage99[hidden]{display:none!important}
+.stage99art{position:relative;flex:1;min-height:0;overflow:hidden;background:radial-gradient(ellipse at 50% 30%,#995dcc,#443675 45%,#110b25 80%);border-bottom:3px solid #bca4dd}
+#stage99hero{position:absolute;left:5%;width:90%;top:4%;height:88%;object-fit:contain;image-rendering:pixelated;z-index:2}
+.stage99spot{position:absolute;inset:0;pointer-events:none;background:conic-gradient(from 156deg at 20% 0%,transparent 0deg,#ffe0ab66 18deg,transparent 37deg),conic-gradient(from 136deg at 80% 0%,transparent,#c3b4ff66 18deg,transparent 37deg)}
+.stage99crowd{position:absolute;bottom:0;left:0;right:0;text-align:center;font-size:clamp(14px,5vw,30px);padding:8px;background:#120d26c9;color:#ffdd8d;z-index:3}
+.stage99panel{background:#080b14;padding:12px 15px;display:grid;gap:9px;border-top:2px solid white;flex:none}
+.stage99panel h2{font-size:clamp(15px,4vw,22px);margin:0;color:#fff0b4}
+#stage99status{font-size:clamp(13px,3.6vw,19px);white-space:pre-line;min-height:3em}
+.stage99meter{height:20px;position:relative;background:#263044;border:1px solid #aaa;overflow:hidden}
+#stage99zone{position:absolute;height:100%;background:#e7bf62;box-shadow:0 0 8px #ffd97d}
+#stage99cursor{position:absolute;top:0;bottom:0;width:4px;background:#fff;box-shadow:0 0 7px white}
+.stage99panel button{min-height:41px;font-size:16px;padding:7px}
+#stage99pose{background:#543c86;border-color:#edcdfd}
+.stage99art.celebrate99{animation:stageCheer99 .65s ease-out}
+@keyframes stageCheer99{0%{filter:brightness(1)}30%{filter:brightness(1.65)}100%{filter:brightness(1)}}
+`;document.head.append(css99);
+let stageRun99=null,stageRAF99=0;
+function stageMenu99(){menuBefore44('コスプレ・ステージ大会\n3回のポーズを決めて審査員を魅了しよう！\n'+(state.stageReward99?'参加賞は受け取り済み。再挑戦は記録のみ。':'評価に応じて経験値と賞金を獲得！'),[['大会に参加する',startStage99],['やめる',closeMenu]])}
+function stageHero99(pose=0){
+ const canvas=stage99.querySelector('#stage99hero'),g=canvas.getContext('2d');canvas.width=280;canvas.height=300;g.clearRect(0,0,280,300);g.imageSmoothingEnabled=false;
+ if(interiorFrames.length&&interiorSheet.naturalWidth){const [x,y,w,h]=interiorFrames[2][1];g.drawImage(interiorSheet,x,y,w,h,0,0,280,200)}
+ const im=state.costume?costumeSprite:sprite,fr=(state.costume?costumeFrames:spriteFrames)[pose%3]?.[1];
+ if(fr&&im.naturalWidth){const [sx,sy,sw,sh]=fr,w=210*sw/sh;g.drawImage(im,sx,sy,sw,sh,(280-w)/2,42,w,210)}
+}
+function startStage99(){closeMenu();hideMessage();held=null;mode='stage99';stage99.hidden=false;stageHero99();
+ stageRun99={round:0,score:0,phase:'intro',pos:0,started:0};stage99.querySelector('#stage99status').textContent='司会「次の出場者は '+state.name+' さん！ 3つのポーズで観客を魅了してください！」';
+ stage99.querySelector('#stage99pose').textContent='ステージに立つ';stage99.querySelector('#stage99exit').textContent='退出する';syncBgm();
+}
+function stageRound99(){const s=stageRun99;if(!s)return;s.phase='play';s.round++;s.started=performance.now();s.center=[.37,.67,.48][s.round-1];s.width=Math.max(.12,.24-(s.round-1)*.045+Math.min(.04,(state.level-1)*.004));stage99.querySelector('#stage99zone').style.left=(s.center-s.width/2)*100+'%';stage99.querySelector('#stage99zone').style.width=s.width*100+'%';stage99.querySelector('#stage99status').textContent=['決めポーズ！','振り向きポーズ！','必殺のラストポーズ！'][s.round-1]+'　'+s.round+'/3\n光る範囲でボタンを押そう。';stage99.querySelector('#stage99pose').textContent='ポーズ！';
+ stageTick99(s.started)
+}
+function stageTick99(t){const s=stageRun99;if(!s||s.phase!=='play')return;const u=(t-s.started)/(1250-(s.round-1)*180);s.pos=1-Math.abs(u%2-1);stage99.querySelector('#stage99cursor').style.left=(s.pos*100)+'%';if(u>=4){stageHit99(true);return}stageRAF99=requestAnimationFrame(stageTick99)}
+function stageHit99(timeout=false){const s=stageRun99;if(!s||s.phase!=='play')return;cancelAnimationFrame(stageRAF99);s.phase='result';const d=Math.abs(s.pos-s.center),points=timeout?0:d<=s.width/2?100:Math.max(0,Math.round(65-d*140));s.score+=points;stageHero99(s.round-1);fxSound40('shutter');const art=stage99.querySelector('.stage99art');art.classList.remove('celebrate99');void art.offsetWidth;art.classList.add('celebrate99');stage99.querySelector('#stage99status').textContent=(points===100?'大歓声！ 完璧なポーズ！':points>=40?'拍手！ なかなかのポーズ！':'惜しい！ タイミングを逃した。')+'\n得点 '+points+' ／ 累計 '+s.score;stage99.querySelector('#stage99pose').textContent=s.round===3?'審査結果へ':'次のポーズへ'}
+function stageFinish99(){const s=stageRun99;if(!s||s.phase==='finished')return;s.phase='finished';const score=Math.min(300,s.score+Math.min(12,Math.floor(state.attack/4)));const priorLevel=state.level;const grade=score>=270?'S':score>=205?'A':score>=120?'B':'C';let exp=0,cash=0;
+ if(!state.stageReward99){exp={S:60,A:40,B:25,C:10}[grade];cash={S:1500,A:900,B:500,C:200}[grade];state.stageReward99=true;state.experience+=exp;state.money+=cash;while(state.experience>=state.level*30){state.level++;state.maxHp+=4;state.hp=state.maxHp;state.maxMp+=2;state.mp=state.maxMp;state.attack+=2;state.defense++}save91()}
+ state.stageBest99=Math.max(state.stageBest99||0,score);save91();
+ stage99.querySelector('#stage99status').textContent='司会「ご参加ありがとうございました！」\n評価 '+grade+' ／ '+score+'点'+(exp?'\nEXP '+exp+' ／ 賞金 '+cash+'円':'\n再挑戦：報酬なし');stage99.querySelector('#stage99pose').textContent='会場に戻る';stage99.querySelector('#stage99exit').textContent='閉じる';if(state.level>priorLevel){stage99.querySelector('#stage99status').textContent+='\nレベルが あがった！';playLevelSe86(()=>{})}else battleSfx('win')
+}
+function closeStage99(){cancelAnimationFrame(stageRAF99);stageRun99=null;stage99.hidden=true;mode='game';state.encounterGrace48=15;syncBgm();draw()}
+stage99.querySelector('#stage99pose').onclick=()=>{const s=stageRun99;if(!s)return;commandBeep();if(s.phase==='intro')stageRound99();else if(s.phase==='play')stageHit99();else if(s.phase==='result'){if(s.round===3)stageFinish99();else stageRound99()}else closeStage99()};
+stage99.querySelector('#stage99exit').onclick=closeStage99;
+const stageValidate99=validateBackup40;validateBackup40=function(raw){const s=stageValidate99(raw);if(s){s.stageReward99=raw.state.stageReward99===true;s.stageBest99=Math.max(0,Math.min(300,Number(raw.state.stageBest99)||0))}return s};
+// Opening: keep music silent until a real user gesture on the disclaimer; preload without playback.
+let bootUnlocked99=false;
+const sync99=syncBgm;syncBgm=function(force=false){if(!bootUnlocked99){bgm.pause();return}return sync99(force)};
+const track99=desiredBgmTrack;desiredBgmTrack=function(){if(mode==='name'||mode==='intro')return 'field';return track99()};
+currentTrack='title';
+window.beginTitle99=()=>{if(bootUnlocked99)return;bootUnlocked99=true;titleMusicUnlocked=true;mode='title';startMusic();syncBgm();};
+const start99=document.querySelector('#start').onclick;document.querySelector('#start').onclick=()=>{start99();syncBgm()};
 
 window.gameBoot96?.finish([wardenField98,document.querySelector('#titleScreen img'),sprite,assets,costumeSprite,npcSheet,interiorSheet,sellerSheet,...pedestrianImages,...Object.values(directionSheets67).map(entry=>entry.im)]);
 </script></html>
