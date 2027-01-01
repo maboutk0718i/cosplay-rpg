@@ -1,4 +1,4 @@
-<!doctype html><html lang="ja" class="loading96"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><title>コスイベRPG 出発編 v0.10.110</title><style id="bootStyle96">
+<!doctype html><html lang="ja" class="loading96"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><title>コスイベRPG 出発編 v0.10.111</title><style id="bootStyle96">
 html.loading96,html.loading96 body{background:#000!important}
 html.loading96 main{visibility:hidden!important}
 #boot96{position:fixed;inset:0;z-index:2147483647;background:#000;color:#fff;display:grid;place-items:center;opacity:1;transition:opacity .45s ease;touch-action:none;box-sizing:border-box;font-family:monospace}
@@ -99,7 +99,7 @@ html.loading96 main{visibility:hidden!important}
  window.gameBoot96={mark,finish};
 })();
 </script>
-<audio id="titleAudio100" src="music/title_v80.mp3?v=80" preload="auto" loop hidden></audio><main><header><b>COSPLAY QUEST <small>v0.10.110</small></b><span><span id="place"></span> · <b id="money"></b></span></header><div id="view"><canvas></canvas><div id="choices"></div><div class="actions closed"><button id="act">はなす</button><button id="stats">つよさ</button><button id="equip">そうび</button><button id="items">どうぐ</button><button id="inspect">しらべる</button><button id="settings">せってい</button></div><div id="msg"></div><div id="exposureNotice" hidden></div><div id="battleScreen"><div class="battleHall"></div><div class="battleStatus" id="battleStatus"></div><div id="battleTargetHelp" hidden>ATTACK! の敵をタップで決定 ／ 別の敵をタップで選択</div><div class="battleEnemies" id="battleEnemies"></div><div class="battleName" id="battleName">やっかいカメコが あらわれた！</div><div class="battleCommands" id="battleCommands"><button data-ba="fight">たたかう</button><button data-ba="talk">はなす</button><button data-ba="shoot">さつえい</button><button data-ba="refuse">ことわる</button><button data-ba="item">どうぐ</button><button data-ba="flee">にげる</button></div><div class="battleLog" id="battleLog">やっかいカメコが あらわれた！</div><div class="battleItems" id="battleItems"></div></div><div id="transformScreen" hidden><div class="sparkles"></div><img id="transformPortrait" alt="着替え演出"><p id="transformCaption"></p></div><div id="fade"></div></div><div class="controls"><div class="pad" id="directionPad" role="group" aria-label="移動用十字パッド"><i class="padArm vertical"></i><i class="padArm horizontal"></i><i class="padArrow up"></i><i class="padArrow left"></i><i class="padArrow down"></i><i class="padArrow right"></i><i class="padCenter"></i><i class="stickKnob"></i></div><div class="utility"><button id="openCommands">コマンド</button><button id="backBtn" class="secondary">戻る</button></div></div><div id="titleScreen"><img alt="COSPLAY QUEST" style="width:100%;max-width:480px;max-height:42%;object-fit:contain;image-rendering:auto" src="graphics/asset_01.png"><div class="title-rule"></div><div class="subtitle">新人レイヤーの、はじめての冒険</div><div style="font-family:monospace;font-size:14px;color:#e8d7a5;letter-spacing:1px">Version 0.10.110</div><div class="title-buttons"><button id="start">▶ START</button><button id="continue">　continue</button></div><div class="subtitle">冒険の記録</div></div><div id="nameScreen"><img class="openingPortrait" src="graphics/opening_portrait.png" alt="普段着の主人公"><h2>主人公のコスネームを決めてください</h2><input class="name-input" id="nameInput" maxlength="6" placeholder="コスネーム（6文字まで）" autocomplete="off"><button id="nameOk">このコスネームで冒険する</button><button id="nameBack">タイトルへ</button></div><div id="introScreen"><img class="openingPortrait" src="graphics/opening_portrait.png" alt="普段着の主人公"><div class="logo" style="font-size:26px">旅立ちの朝</div><div id="openingText"></div><button id="introNext">▶ つづける</button></div></main><style id="enemyScaleV1025">
+<audio id="titleAudio100" src="music/title_v80.mp3?v=80" preload="auto" loop hidden></audio><main><header><b>COSPLAY QUEST <small>v0.10.111</small></b><span><span id="place"></span> · <b id="money"></b></span></header><div id="view"><canvas></canvas><div id="choices"></div><div class="actions closed"><button id="act">はなす</button><button id="stats">つよさ</button><button id="equip">そうび</button><button id="items">どうぐ</button><button id="inspect">しらべる</button><button id="settings">せってい</button></div><div id="msg"></div><div id="exposureNotice" hidden></div><div id="battleScreen"><div class="battleHall"></div><div class="battleStatus" id="battleStatus"></div><div id="battleTargetHelp" hidden>ATTACK! の敵をタップで決定 ／ 別の敵をタップで選択</div><div class="battleEnemies" id="battleEnemies"></div><div class="battleName" id="battleName">やっかいカメコが あらわれた！</div><div class="battleCommands" id="battleCommands"><button data-ba="fight">たたかう</button><button data-ba="talk">はなす</button><button data-ba="shoot">さつえい</button><button data-ba="refuse">ことわる</button><button data-ba="item">どうぐ</button><button data-ba="flee">にげる</button></div><div class="battleLog" id="battleLog">やっかいカメコが あらわれた！</div><div class="battleItems" id="battleItems"></div></div><div id="transformScreen" hidden><div class="sparkles"></div><img id="transformPortrait" alt="着替え演出"><p id="transformCaption"></p></div><div id="fade"></div></div><div class="controls"><div class="pad" id="directionPad" role="group" aria-label="移動用十字パッド"><i class="padArm vertical"></i><i class="padArm horizontal"></i><i class="padArrow up"></i><i class="padArrow left"></i><i class="padArrow down"></i><i class="padArrow right"></i><i class="padCenter"></i><i class="stickKnob"></i></div><div class="utility"><button id="openCommands">コマンド</button><button id="backBtn" class="secondary">戻る</button></div></div><div id="titleScreen"><img alt="COSPLAY QUEST" style="width:100%;max-width:480px;max-height:42%;object-fit:contain;image-rendering:auto" src="graphics/asset_01.png"><div class="title-rule"></div><div class="subtitle">新人レイヤーの、はじめての冒険</div><div style="font-family:monospace;font-size:14px;color:#e8d7a5;letter-spacing:1px">Version 0.10.111</div><div class="title-buttons"><button id="start">▶ START</button><button id="continue">　continue</button></div><div class="subtitle">冒険の記録</div></div><div id="nameScreen"><img class="openingPortrait" src="graphics/opening_portrait.png" alt="普段着の主人公"><h2>主人公のコスネームを決めてください</h2><input class="name-input" id="nameInput" maxlength="6" placeholder="コスネーム（6文字まで）" autocomplete="off"><button id="nameOk">このコスネームで冒険する</button><button id="nameBack">タイトルへ</button></div><div id="introScreen"><img class="openingPortrait" src="graphics/opening_portrait.png" alt="普段着の主人公"><div class="logo" style="font-size:26px">旅立ちの朝</div><div id="openingText"></div><button id="introNext">▶ つづける</button></div></main><style id="enemyScaleV1025">
 /* 敵表示領域を下へ移動。上ステータスと下UIの間に収める */
 .battleEnemies{left:1%!important;right:1%!important;top:19%!important;bottom:29%!important;gap:6px!important;align-items:flex-end!important;justify-content:center!important}
 .battleEnemy{flex:none!important;max-height:100%!important}
@@ -387,7 +387,7 @@ directionPad.addEventListener('pointermove',e=>{if(e.pointerId===padPointer)trac
 for(const ev of ['pointerup','pointercancel','lostpointercapture'])directionPad.addEventListener(ev,e=>{if(e.pointerId===padPointer){e.preventDefault();stopPad()}});
 for(const ev of ['touchstart','touchmove','touchend','contextmenu','selectstart','dragstart'])directionPad.addEventListener(ev,e=>e.preventDefault(),{passive:false});window.addEventListener('blur',stopPad);
 const actionPanel=document.querySelector('.actions');function toggleCommandPanel(force){const shouldOpen=force===undefined?actionPanel.classList.contains('closed'):force;if(shouldOpen)actionPanel.classList.remove('closed');else actionPanel.classList.add('closed')}document.querySelector('#openCommands').onclick=()=>{if(mode!=='game')return;startMusic();if(typeBusy){finishText();return}commandBeep();toggleCommandPanel(actionPanel.classList.contains('closed'))};document.querySelector('#backBtn').onclick=()=>{if(typeBusy){finishText();return}if(document.querySelector('#choices').style.display==='block'){closeMenu();return}if(!actionPanel.classList.contains('closed')){toggleCommandPanel(false);return}hideMessage()};document.querySelector('#act').onclick=act;document.querySelector('#stats').onclick=()=>{if(mode!=='game'||transition||walking)return;openMenu('つよさ',[['名前：'+state.name+' ／ レベル '+state.level,()=>{}],['HP（体力）：'+state.hp+' / '+state.maxHp,()=>{}],['MP（気力）：'+state.mp+' / '+state.maxMp,()=>{}],['攻撃力（表現力）：'+state.attack,()=>{}],['守備力（落ち着き）：'+state.defense,()=>{}],['経験値：'+state.experience,()=>{}],['所持金：'+state.money.toLocaleString()+'円',()=>{}],['閉じる',closeMenu]])};document.querySelector('#equip').onclick=()=>{if(mode==='game')openMenu('そうび',[['衣装：'+(state.costume?'幻想の魔法使い':'普段着'),()=>{}],['荷物：'+(state.costume?'更衣室に保管':'キャリーバッグ'),()=>{}],['閉じる',closeMenu]])};document.querySelector('#items').onclick=()=>{if(mode==='game')inventory()};document.querySelector('#inspect').onclick=act;
-let sfxOn=true;function record(){if(mode!=='game'||transition||walking)return;try{localStorage.setItem('cosplay-rpg-v05',JSON.stringify(state));say('{name}の冒険を記録した！');closeMenu()}catch(e){say('このブラウザでは記録できません。')}}function settingsMenu(){if(mode!=='game'||transition||walking)return;openMenu('せってい',[['きろく（セーブ）',record],['BGM：'+(musicOn?'ON':'OFF')+' 切替',()=>{musicOn=!musicOn;saveSettings();if(musicOn)startMusic();else bgm.pause();settingsMenu()}],['効果音：'+(sfxOn?'ON':'OFF')+' 切替',()=>{sfxOn=!sfxOn;saveSettings();settingsMenu()}],['タイトルに戻る',()=>openMenu('ほんとうに戻りますか？',[['はい',()=>{closeMenu();showTitle()}],['いいえ',settingsMenu]])],['閉じる',closeMenu]])}function saveSettings(){try{localStorage.setItem('cosplay-quest-settings',JSON.stringify({musicOn,sfxOn}))}catch(e){}}try{const opts=JSON.parse(localStorage.getItem('cosplay-quest-settings'));if(opts){musicOn=opts.musicOn!==false;sfxOn=opts.sfxOn!==false}}catch(e){}document.querySelector('#settings').onclick=settingsMenu;let selectedCommand=0;const commands=['act','stats','equip','items','inspect','settings'];function selectCommand(i){selectedCommand=i;commands.forEach((id,j)=>document.querySelector('#'+id).classList.toggle('active',i===j))}commands.forEach((id,i)=>{const b=document.querySelector('#'+id);const action=b.onclick;b.onclick=()=>{if(mode!=='game')return;selectCommand(i);commandBeep();action();document.querySelector('.actions').classList.add('closed')};b.onpointerenter=()=>{if(mode==='game')selectCommand(i)}});selectCommand(0);const titleScreen=document.querySelector('#titleScreen');let titleMusicUnlocked=false;function unlockTitleMusic(){if(titleMusicUnlocked)return;titleMusicUnlocked=true;startMusic();syncBgm()}titleScreen.addEventListener('pointerdown',unlockTitleMusic,{passive:true});titleScreen.addEventListener('touchstart',unlockTitleMusic,{passive:true});titleScreen.addEventListener('click',unlockTitleMusic);document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('#choices button,#titleScreen button,#nameScreen button,#introScreen button'))commandBeep()});
+let sfxOn=true;function record(){if(mode!=='game'||transition||walking)return;try{writeSave111(JSON.stringify(state));say('{name}の冒険を記録した！');closeMenu()}catch(e){say('このブラウザでは記録できません。')}}function settingsMenu(){if(mode!=='game'||transition||walking)return;openMenu('せってい',[['きろく（セーブ）',record],['BGM：'+(musicOn?'ON':'OFF')+' 切替',()=>{musicOn=!musicOn;saveSettings();if(musicOn)startMusic();else bgm.pause();settingsMenu()}],['効果音：'+(sfxOn?'ON':'OFF')+' 切替',()=>{sfxOn=!sfxOn;saveSettings();settingsMenu()}],['タイトルに戻る',()=>openMenu('ほんとうに戻りますか？',[['はい',()=>{closeMenu();showTitle()}],['いいえ',settingsMenu]])],['閉じる',closeMenu]])}function saveSettings(){try{localStorage.setItem('cosplay-quest-settings',JSON.stringify({musicOn,sfxOn}))}catch(e){}}try{const opts=JSON.parse(localStorage.getItem('cosplay-quest-settings'));if(opts){musicOn=opts.musicOn!==false;sfxOn=opts.sfxOn!==false}}catch(e){}document.querySelector('#settings').onclick=settingsMenu;let selectedCommand=0;const commands=['act','stats','equip','items','inspect','settings'];function selectCommand(i){selectedCommand=i;commands.forEach((id,j)=>document.querySelector('#'+id).classList.toggle('active',i===j))}commands.forEach((id,i)=>{const b=document.querySelector('#'+id);const action=b.onclick;b.onclick=()=>{if(mode!=='game')return;selectCommand(i);commandBeep();action();document.querySelector('.actions').classList.add('closed')};b.onpointerenter=()=>{if(mode==='game')selectCommand(i)}});selectCommand(0);const titleScreen=document.querySelector('#titleScreen');let titleMusicUnlocked=false;function unlockTitleMusic(){if(titleMusicUnlocked)return;titleMusicUnlocked=true;startMusic();syncBgm()}titleScreen.addEventListener('pointerdown',unlockTitleMusic,{passive:true});titleScreen.addEventListener('touchstart',unlockTitleMusic,{passive:true});titleScreen.addEventListener('click',unlockTitleMusic);document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('#choices button,#titleScreen button,#nameScreen button,#introScreen button'))commandBeep()});
 document.addEventListener('contextmenu',e=>e.preventDefault());document.addEventListener('selectstart',e=>{if(e.target.id!=='nameInput')e.preventDefault()});window.addEventListener('keydown',e=>{const d={ArrowUp:'up',ArrowDown:'down',ArrowLeft:'left',ArrowRight:'right'}[e.key];if(d&&mode==='game'){e.preventDefault();startMusic();dialog=null;held=d;move(d)}else if(e.key==='Enter'&&mode==='game'){e.preventDefault();act()}else if((e.key==='Escape'||e.key==='Backspace')&&mode==='game'){e.preventDefault();if(document.querySelector('#choices').style.display==='block')closeMenu();else document.querySelector('.actions').classList.toggle('closed')}});window.addEventListener('keyup',()=>{held=null;bumpLatched=false});window.addEventListener('blur',()=>{held=null;bumpLatched=false});document.addEventListener('visibilitychange',()=>{held=null;if(document.hidden){bgm.pause();if(audio)audio.suspend()}else if(musicOn){if(audio)audio.resume();syncBgm()}});try{const s=JSON.parse(localStorage.getItem('cosplay-rpg-v05'));if(s&&scenes[s.scene]&&Number.isInteger(s.x)&&Number.isInteger(s.y)&&Number.isInteger(s.money)&&s.money>=0&&s.items&&typeof s.items==='object'){const prev=state;state={...state,...s};if(blocked(s.x,s.y))state=prev}}catch(e){}rx=state.x;ry=state.y;let hasSave=false;try{hasSave=!!localStorage.getItem('cosplay-rpg-v05')}catch(e){}document.querySelector('#continue').disabled=!hasSave;function showTitle(){held=null;mode='title';startMusic();finishText();document.querySelector('.actions').classList.add('closed');document.querySelector('#titleScreen').style.display='flex';document.querySelector('#nameScreen').style.display='none';document.querySelector('#introScreen').style.display='none';try{document.querySelector('#continue').disabled=!localStorage.getItem('cosplay-rpg-v05')}catch(e){}}document.querySelector('#start').onclick=()=>{startMusic();mode='name';document.querySelector('.actions').classList.add('closed');document.querySelector('#titleScreen').style.display='none';document.querySelector('#nameScreen').style.display='flex';document.querySelector('#nameInput').value='';};document.querySelector('#nameBack').onclick=showTitle;document.querySelector('#continue').onclick=()=>{document.querySelector('.actions').classList.add('closed');try{const saved=JSON.parse(localStorage.getItem('cosplay-rpg-v05'));if(saved&&scenes[saved.scene])state={name:'新人',costume:false,hp:100,maxHp:100,mp:30,maxMp:30,attack:8,defense:5,level:1,experience:0,upgrades:{},encounterSteps:0,...saved,upgrades:saved.upgrades||{},encounterSteps:saved.encounterSteps||0}}catch(e){}rx=state.x;ry=state.y;walking=null;transition=null;portalLock=null;mode='game';document.querySelector('#titleScreen').style.display='none';say('{name}の冒険を再開した。 '+hints[state.scene]);startMusic()};function introPage(){const pages=[state.name+'。\nそれが、私のコスネーム。\n今日、私は初めての大型コスプレイベントへ向かう。','昨夜まで何度も衣装を直し、\nウィッグも、小道具も準備した。\nそれでも胸は、期待と不安でいっぱいだ。','誰かに話しかけてもらえるかな。\n写真を撮ってもらえるかな。\n……うん、まずは一歩、踏み出そう！','キャリーバッグを手に、家の扉へ。\n今日の会場は「ちゅどーむ」。\n私の冒険が、ここから始まる。'];typeText(document.querySelector('#openingText'),pages[introIndex])}document.querySelector('#nameOk').onclick=()=>{const name=document.querySelector('#nameInput').value.trim();if(!name){document.querySelector('#nameInput').placeholder='名前を入力してください';return}state={scene:'home',x:7,y:7,dir:'down',money:10000,items:{},registered:false,name:Array.from(name).slice(0,6).join(''),costume:false,hp:100,maxHp:100,mp:30,maxMp:30,attack:8,defense:5,level:1,experience:0,upgrades:{},encounterSteps:0};rx=7;ry=7;transition=null;walking=null;portalLock=null;mode='intro';introIndex=0;document.querySelector('#nameScreen').style.display='none';document.querySelector('#introScreen').style.display='flex';startMusic();introPage()};document.querySelector('#introNext').onclick=()=>{if(typeBusy){finishText();return}introIndex++;if(introIndex<4)introPage();else{mode='game';document.querySelector('#introScreen').style.display='none';showControls40(true)}};document.querySelector('#msg').onclick=()=>{if(typeBusy){finishText();return}commandBeep();hideMessage()};
 window.addEventListener('resize',fit);if(window.visualViewport){visualViewport.addEventListener('resize',fit);visualViewport.addEventListener('scroll',fit)}function initHeroFrames(){if(sprite.complete&&sprite.naturalWidth)spriteFrames=boundsGrid(sprite,[160,490,770,1100],[0,311,611,907,1254]);if(costumeSprite.complete&&costumeSprite.naturalWidth)costumeFrames=boundsGrid(costumeSprite,[160,490,770,1100],[0,311,611,907,1254])}sprite.onload=()=>{initHeroFrames();draw()};costumeSprite.onload=()=>{initHeroFrames();draw()};initHeroFrames();fit();requestAnimationFrame(frame);
 // v0.10.80: targeted commands and costume sequence
@@ -578,10 +578,10 @@ const chooseBefore40=selectActionTarget39;selectActionTarget39=function(a){choos
 function showControls40(first=false){if(mode!=='game')return;held=null;walking=null;hideMessage();openMenu('操作方法\n\n画面を上下左右にフリックすると移動できます。\n画面をワンタップするとコマンドが開きます。\n文章はタップで進めます。\n\n戦闘では行動を選び、ATTACK! の敵をタップで決定。\n\n「せってい」から操作説明の確認、セーブ、バックアップの保存・読み込みができます。',[[first?'冒険をはじめる':'閉じる',()=>{closeMenu();if(first)say('{name}の旅立ちの朝。下側の玄関から出発しよう。')}]]);document.querySelector('#choices').classList.add('controlsHelp40')}
 const closeMenuBefore40=closeMenu;closeMenu=function(){document.querySelector('#choices').classList.remove('controlsHelp40');closeMenuBefore40()};
 const fieldActionBefore40=fieldTouchAction;fieldTouchAction=function(dx,dy){if(menuOpen&&document.querySelector('#choices').classList.contains('controlsHelp40'))return;fieldActionBefore40(dx,dy)};
-function downloadBackup40(){if(mode!=='game'||walking||transition)return;try{localStorage.setItem('cosplay-rpg-v05',JSON.stringify(state));const file=new Blob([JSON.stringify({format:'COSPLAY_QUEST_SAVE',version:1,savedAt:new Date().toISOString(),state},null,2)],{type:'application/json'});const url=URL.createObjectURL(file),a=document.createElement('a');a.href=url;a.download='cosplay-quest-backup.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);closeMenu();say('冒険を記録し、バックアップの保存を開始した。')}catch(e){closeMenu();say('バックアップを保存できませんでした。')}}
+function downloadBackup40(){if(debugActive111)return;if(mode!=='game'||walking||transition)return;try{writeSave111(JSON.stringify(state));const file=new Blob([JSON.stringify({format:'COSPLAY_QUEST_SAVE',version:1,savedAt:new Date().toISOString(),state},null,2)],{type:'application/json'});const url=URL.createObjectURL(file),a=document.createElement('a');a.href=url;a.download='cosplay-quest-backup.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);closeMenu();say('冒険を記録し、バックアップの保存を開始した。')}catch(e){closeMenu();say('バックアップを保存できませんでした。')}}
 function validateBackup40(raw){if(!raw||raw.format!=='COSPLAY_QUEST_SAVE'||raw.version!==1||!raw.state)return null;const s=raw.state;if(!scenes[s.scene]||typeof s.name!=='string'||s.name.length<1||s.name.length>10||!['up','down','left','right'].includes(s.dir)||!Number.isInteger(s.x)||!Number.isInteger(s.y)||s.x<1||s.y<1||s.x>=scenes[s.scene].w-1||s.y>=scenes[s.scene].h-1)return null;for(const key of ['money','hp','maxHp','mp','maxMp','attack','defense','level','experience'])if(!Number.isSafeInteger(s[key])||s[key]<0||s[key]>100000000)return null;if(s.level<1||s.maxHp<1||s.hp>s.maxHp||s.mp>s.maxMp||!s.items||typeof s.items!=='object'||Array.isArray(s.items))return null;for(const [id,n]of Object.entries(s.items))if(!itemDefs[id]||!Number.isSafeInteger(n)||n<0||n>100000)return null;const items={};for(const [id,n]of Object.entries(s.items))items[id]=n;const upgrades={};for(const id of Object.keys(s.upgrades||{}))if(itemDefs[id]&&s.upgrades[id]===true)upgrades[id]=true;return {scene:s.scene,x:s.x,y:s.y,dir:s.dir,name:s.name,money:s.money,hp:s.hp,maxHp:s.maxHp,mp:s.mp,maxMp:s.maxMp,attack:s.attack,defense:s.defense,level:s.level,experience:s.experience,items,upgrades,costume:s.costume===true,registered:s.registered===true,encounterSteps:Number.isSafeInteger(s.encounterSteps)&&s.encounterSteps>=0?s.encounterSteps:0}}
 const restoreInput40=document.createElement('input');restoreInput40.type='file';restoreInput40.accept='.json,application/json';restoreInput40.hidden=true;document.body.append(restoreInput40);
-restoreInput40.onchange=async()=>{const f=restoreInput40.files[0];restoreInput40.value='';if(!f)return;try{if(f.size>1000000)throw Error();const saved=validateBackup40(JSON.parse(await f.text()));if(!saved)throw Error();openMenu(saved.name+'／Lv '+saved.level+' のバックアップを読み込みますか？\n現在の冒険とセーブを置き換えます。',[['読み込む',()=>{try{localStorage.setItem('cosplay-rpg-v05',JSON.stringify(saved))}catch(e){closeMenu();say('セーブを保存できないため、読み込みを中止しました。');return}state=saved;rx=state.x;ry=state.y;walking=null;transition=null;held=null;portalLock=null;contactLock=null;closeMenu();draw();say('バックアップから冒険を復元した。');startMusic()}],['やめる',settingsMenu]])}catch(e){closeMenu();say('このファイルは有効なバックアップではありません。')}};
+restoreInput40.onchange=async()=>{if(debugActive111){restoreInput40.value='';return}const f=restoreInput40.files[0];restoreInput40.value='';if(!f)return;try{if(f.size>1000000)throw Error();const saved=validateBackup40(JSON.parse(await f.text()));if(!saved)throw Error();openMenu(saved.name+'／Lv '+saved.level+' のバックアップを読み込みますか？\n現在の冒険とセーブを置き換えます。',[['読み込む',()=>{try{writeSave111(JSON.stringify(saved))}catch(e){closeMenu();say('セーブを保存できないため、読み込みを中止しました。');return}state=saved;rx=state.x;ry=state.y;walking=null;transition=null;held=null;portalLock=null;contactLock=null;closeMenu();draw();say('バックアップから冒険を復元した。');startMusic()}],['やめる',settingsMenu]])}catch(e){closeMenu();say('このファイルは有効なバックアップではありません。')}};
 settingsMenu=function(){if(mode!=='game'||walking||transition)return;openMenu('せってい',[['操作説明',()=>showControls40(false)],['きろく（セーブ）',record],['BGM：'+(musicOn?'ON':'OFF')+' 切替',()=>{musicOn=!musicOn;saveSettings();if(musicOn)startMusic();else bgm.pause();settingsMenu()}],['効果音：'+(sfxOn?'ON':'OFF')+' 切替',()=>{sfxOn=!sfxOn;saveSettings();settingsMenu()}],['タイトルに戻る',()=>openMenu('ほんとうに戻りますか？',[['はい',()=>{closeMenu();showTitle()}],['いいえ',settingsMenu]])],['閉じる',closeMenu]])};
 
 document.querySelector('#settings').onclick=()=>{if(mode!=='game')return;commandBeep();toggleCommandPanel(false);settingsMenu()};
@@ -2254,7 +2254,7 @@ function animateGate86(){
   state.twinGateOpen86=true;gateSequence86=null;fieldCamera86=null;syncGuards86();
   mode='game';state.encounterGrace48=15;setBgmOverride('');say('展望塔への道が開かれた！');
   // Persist story progress using the same save slot, including victory rewards.
-  try{localStorage.setItem('cosplay-rpg-v05',JSON.stringify(state));document.querySelector('#continue').disabled=false}catch(e){}
+  try{writeSave111(JSON.stringify(state));document.querySelector('#continue').disabled=false}catch(e){}
  }
  requestAnimationFrame(tick);
 }
@@ -2428,14 +2428,14 @@ performTargetAction=function(a,i){
  }
  return attack90(a,i)
 };
-function startMabo90(){
+function startMabo90(debugPhase111=1){
  if(state.maboDefeated90)return;
  musicTrackOverride='';held=null;walking=null;closeMenu();hideMessage();document.querySelector('.actions').classList.add('closed');resetCommand63();guardArmed90=false;
- mode='battle';const hp=MABO_DEBUG90?45:180;
- battle={mabo90:true,phase90:1,count:1,maxHp:hp,hp:[hp],types:['mabo90'],busy:true};
+ mode='battle';const second=debugPhase111===2&&debugActive111;const hp=second?(MABO_DEBUG90?65:230):(MABO_DEBUG90?45:180);
+ battle={mabo90:true,phase90:second?2:1,count:1,maxHp:hp,hp:[hp],types:[second?'maboDemon90':'mabo90'],busy:true};
  battleQueue=[];battleTyping=false;battleAwaiting=false;
  const bs=document.querySelector('#battleScreen');bs.style.display='block';bs.classList.remove('encounter');void bs.offsetWidth;bs.classList.add('encounter');document.querySelector('#battleItems').style.display='none';
- syncBgm(true);renderBattle();battleSfx('encounter');battleSay('聖帝マーボが 立ちはだかった！',()=>{if(battle){battle.busy=false;renderBattle()}})
+ syncBgm(true);renderBattle();battleSfx('encounter');battleSay(second?ENEMIES.maboDemon90.name+'が あらわれた！':'聖帝マーボが 立ちはだかった！',()=>{if(battle){battle.busy=false;renderBattle()}})
 }
 const win90=battleWin;
 battleWin=function(){
@@ -2665,7 +2665,7 @@ function defeat91(){
 }
 let photoLevel91=false;const sync91=syncBgm;syncBgm=function(force=false){if(mode==='dead91'||photoLevel91){bgm.pause();return}return sync91(force)};
 deaths91.onclick=()=>{if(mode!=='dead91')return;const outsideCostume91=!!state.costume&&['street','venueStreet','station','platform','arrival','arrivalHall','shop'].includes(state.scene);deaths91.hidden=true;state.money=Math.floor(state.money/2);state.hp=state.maxHp;state.mp=state.maxMp;closeBattle();state.encounterGrace48=15;const dressed=!!state.costume;state.scene=dressed?'aid91':'home';state.x=rx=dressed?5:7;state.y=ry=dressed?6:7;state.dir='down';mode='game';transition=null;portalLock=null;dialogue44=null;held=null;walking=null;musicTrackOverride='';syncBgm(true);draw();const wakeLines91=outsideCostume91?['スタッフ「気がつきましたか？ 会場の外で倒れていたので、ここまで運ばれてきたんですよ。」','スタッフ「まったく！ コスプレ衣装のまま会場の外を出歩いてはいけません！ イベントのルールを守ってください！」','スタッフ「外へ出るときは、必ず更衣室で私服に着替えてくださいね！」']:[dressed?'スタッフ「気がつきましたか？ 会場で倒れていたんですよ。あまり無理をしないでくださいね。」':'気がつくと、自宅の部屋に戻っていた。もう一度、会場へ向かおう。'];speak44([...wakeLines91,'HPとMPが回復した。所持金は半分になった。']);save91()};
-function save91(){try{localStorage.setItem('cosplay-rpg-v05',JSON.stringify(state));document.querySelector('#continue').disabled=false}catch(e){}}
+function save91(){try{writeSave111(JSON.stringify(state));document.querySelector('#continue').disabled=false}catch(e){}}
 
 // Persistent chests: place in walkable spaces, never across mandatory corridors.
 const chestPlans91={
@@ -4169,6 +4169,122 @@ const endOldSync109=syncBgm;syncBgm=function(force=false){if(mode==='ending109'&
 const endOldEncounter109=maybeEncounter;maybeEncounter=function(){if(mode==='ending109'||(state.ending109Complete&&state.scene==='rooftop'))return;return endOldEncounter109()};
 const endOldNpcs109=updateNpcs;updateNpcs=function(t){if(mode==='ending109')return;return endOldNpcs109(t)};
 document.addEventListener('visibilitychange',()=>{if(mode!=='ending109'||ePhase109!=='roll'||eFallback109)return;if(document.hidden){ending109Audio.pause()}else{eLast109=performance.now();ending109Audio.play().catch(()=>{eFallback109=true;eElapsed109=ending109Audio.currentTime||0;eLast109=performance.now()})}});
+
+// v0.10.111: developer-only jump menu; never persist a debug adventure.
+var debugActive111=false;
+const DEBUG_MENU111=true; // Set false for the public release.
+function writeSave111(value){if(debugActive111)return false;localStorage.setItem('cosplay-rpg-v05',value);return true}
+const debugGroups111=[
+ ['街・会場まで',[
+ ['home','自宅','home',7,7,1,0],['street','街・地下鉄への道','street',5,7,1,0],
+ ['shop','コンビニ','shop',8,10,1,0],['station','地下鉄・改札階','station',10,12,1,0],
+ ['platform','地下鉄・ホーム','platform',12,9,1,0],['arrival','最寄り駅・ホーム','arrival',12,5,1,0],
+ ['arrivalHall','最寄り駅・改札階','arrivalHall',10,10,1,0],['venueStreet','会場前・入場待ち','venueStreet',24,20,1,0]]],
+ ['コスプレ会場',[
+ ['venue','受付','venue',10,13,1,1],['dressing','更衣室','dressing',8,11,1,2],
+ ['hall','1階（依頼イベント前）','hall',4,30,1,3],['hall2','2階 撮影交流フロア','hall2',4,8,4,4],
+ ['rooftop','屋上','rooftop',5,8,6,4],['aid','運営本部・救護室','aid91',5,6,3,4],
+ ['stage','ステージ大会','hall',29,8,4,4]]],
+ ['展望塔・各階',[
+ ['tower','塔1階 エントランス','tower',15,31,8,5],['towerInner','塔2階 展示回廊','towerInner',5,28,10,5],
+ ['prison','塔2階 幽閉室（鍵入手済）','towerInner',35,35,10,6],
+ ['towerMid','塔3階 迷路（キーアイテム入手済）','towerMid',12,72,12,7],
+ ['towerUpper','塔上層回廊','towerUpper',14,23,15,8],['towerBoss','最上階 聖帝の玉座','towerBoss',13,21,17,8]]],
+ ['ボス戦',[
+ ['twins','雷牙・風牙戦','rooftop',34,17,8,4],['warden','ウイグラ獄長戦','towerInner',35,32,10,5],
+ ['kurapyuka','クラピュカ・オブセッション戦','towerMid',26,8,12,7],
+ ['mabo1','聖帝マーボ 第一形態戦','towerBoss',13,10,17,8],
+ ['mabo2','聖神マーボ 第二形態戦','towerBoss',13,10,17,8]]],
+ ['エンディング',[
+ ['memory','マーボ撃破後・回想','towerBoss',13,11,17,8],
+ ['descent','昇天後・塔を下りる','towerBoss',13,11,17,9],
+ ['reunion','屋上・再会と祝福','rooftop',35,17,17,9],
+ ['lodge','ローゼの山荘','towerBoss',13,11,17,9],
+ ['credits','エンディングクレジット','towerBoss',13,11,17,9],
+ ['fin','Fin 最終画面','towerBoss',13,11,17,9]]]
+];
+const debugRows111=debugGroups111.flatMap(g=>g[1]);
+function debugState111(row,name){
+ const [id,label,scene,x,y,lv,p]=row,items={},equipment={};
+ if(p>=3){Object.assign(items,{onigiri:5,bento:3,coffee:5,energy:3,blBook:2,plush91:2,acrylic91:2});const gear=lv>=10?['cosplaySword','choker','badge','bag','setting']:lv>=4?['wand','bracelet','wristband','bl1']:[];for(const id of gear){items[id]=1;equipment[itemDefs[id].slot]=id}}
+ if(p===6)items.prisonKey98=1;
+ if(p===7)items.kurapyukaGift=1;
+ const bonus=equipmentBonuses41(equipment);
+ const maxHp=100+(lv-1)*4+bonus.maxHp,maxMp=30+(lv-1)*2+bonus.maxMp;
+ return {scene,x,y,dir:['twins','warden','kurapyuka','mabo1','mabo2','prison'].includes(id)?'up':'down',name,money:10000,items,registered:p>=2,costume:p>=3,hp:maxHp,maxHp,mp:maxMp,maxMp,attack:8+(lv-1)*2+bonus.attack,defense:5+lv-1+bonus.defense,level:lv,experience:(lv-1)*30,upgrades:{},equipment,equipmentVersion:1,encounterSteps:0,encounterGrace48:15,chests91:{},queueDone104:p>=1,rescueQuest106:p>=4,twinGateOpen86:p>=5,wardenDefeated98:p>=6,prisonOpen98:p>=7,sisterRescued:p>=7,midDoorOpen:p>=8||id==='kurapyuka',midBossDefeated:p>=8,midLayout84:2,maboDefeated90:p>=9,ending109Pending:p>=9,ending109Pendant:p>=9,ending109Ascended:p>=9,ending109Complete:false};
+}
+function debugSpawn111(x,y){
+ const m=scenes[state.scene];
+ if(!blocked(x,y))return [x,y];
+ for(let d=1;d<=Math.max(m.w,m.h);d++)for(let dy=-d;dy<=d;dy++)for(const dx of new Set([d-Math.abs(dy),-d+Math.abs(dy)])){
+  const a=x+dx,b=y+dy;if(a>0&&b>0&&a<m.w-1&&b<m.h-1&&!blocked(a,b)&&!contactAt(state.scene,a,b))return [a,b];
+ }
+ throw Error('デバッグ開始地点がありません');
+}
+const debugStyle111=document.createElement('style');debugStyle111.textContent=`
+#debugStart111{font-size:16px;color:#e8cc8a;white-space:nowrap}
+#debugPanel111[hidden],#debugExit111[hidden]{display:none!important}
+#debugPanel111{position:absolute;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;background:#0b101aef;padding:12px;touch-action:pan-y}
+#debugPanel111 .debugBox111{width:min(94%,480px);max-height:95%;border:2px solid #bda36c;background:#0b111b;padding:12px;display:flex;flex-direction:column;gap:7px;box-shadow:0 0 24px #0009}
+#debugPanel111 h2{font-size:clamp(17px,5vw,23px);margin:0;color:#f2d68f}
+#debugPanel111 p{font-size:12px;line-height:1.35;margin:0;color:#ccc}
+#debugPanel111 button{display:block;width:100%;min-height:32px;padding:8px;text-align:left;background:#151e2c;border:1px solid #a3afba;font-size:clamp(12px,3.7vw,17px);color:#fff}
+#debugPanel111 button:hover,#debugPanel111 button:focus-visible{border-color:#f4d991;color:#f4d991}
+#debugPanel111 .debugList111{display:grid;gap:5px;grid-template-columns:1fr;overflow:auto;min-height:0;touch-action:pan-y}
+#debugPanel111 .debugBack111{color:#e8cc8a;text-align:center}
+#debugExit111{white-space:nowrap;border:1px solid #bda36c;background:#23222a;color:#f0d185;padding:3px 5px;font-size:11px;min-width:0;line-height:1.1}
+@media(max-height:550px){#debugPanel111 .debugList111{grid-template-columns:1fr 1fr}#debugPanel111 button{padding:5px}}
+`;document.head.append(debugStyle111);
+const debugPanel111=document.createElement('section');debugPanel111.id='debugPanel111';debugPanel111.hidden=true;debugPanel111.setAttribute('aria-label','デバッグ開始地点');
+debugPanel111.innerHTML='<div class="debugBox111"><h2></h2><p>通常セーブには保存されません。</p><div class="debugList111"></div><button class="debugBack111">戻る</button></div>';
+document.querySelector('main').append(debugPanel111);
+const debugExit111=document.createElement('button');debugExit111.id='debugExit111';debugExit111.textContent='DEBUG ↩';debugExit111.hidden=true;debugExit111.title='デバッグを終了してタイトルへ';document.querySelector('header').insertBefore(debugExit111,document.querySelector('header>span'));
+debugExit111.onclick=()=>{if(debugActive111&&window.confirm('デバッグを終了してタイトルに戻りますか？'))location.reload()};
+const debugStart111=document.createElement('button');debugStart111.id='debugStart111';debugStart111.textContent='　デバッグモード';debugStart111.hidden=!DEBUG_MENU111;document.querySelector('.title-buttons').append(debugStart111);
+if(!DEBUG_MENU111)debugStart111.style.display='none';
+function debugMenu111(group=null){
+ if(!DEBUG_MENU111||mode!=='title')return;
+ debugPanel111.hidden=false;
+ debugPanel111.querySelector('h2').textContent=group===null?'デバッグモード ／ 開始地点':debugGroups111[group][0];
+ const list=debugPanel111.querySelector('.debugList111');list.replaceChildren();
+ function button(label,action,id){const b=document.createElement('button');b.textContent=label;b.onclick=action;if(id)b.dataset.debugId=id;list.append(b)}
+ if(group===null)debugGroups111.forEach(([label],i)=>button(label,()=>debugMenu111(i)));
+ else for(const row of debugGroups111[group][1])button(row[1]+(group<4?'　Lv '+row[5]:''),()=>debugLaunch111(row),row[0]);
+ debugPanel111.querySelector('.debugBack111').onclick=()=>{if(group===null)debugPanel111.hidden=true;else debugMenu111()};
+}
+debugStart111.onclick=()=>{commandBeep();debugMenu111()};
+const debugOldRecord111=record;record=function(){if(debugActive111){closeMenu();say('デバッグ中は通常セーブに記録されません。');return}return debugOldRecord111()};
+const debugOldShowTitle111=showTitle;showTitle=function(){if(debugActive111){location.reload();return}debugPanel111.hidden=true;return debugOldShowTitle111()};
+function debugEndingOverlay111(){
+ mode='ending109';eRun109++;eBusy109=false;eFieldVolume110=bgm.volume>0?bgm.volume:.08;
+ document.body.classList.add('ending109mode');ending109.hidden=false;bgm.pause();
+ eFade109.style.transition='opacity .8s ease';eFade109.style.opacity='0';eCaption109.textContent='';eCaption109.style.opacity='1';eCaption109.style.top='8%';eArt109.style.backgroundImage='none';eMsg109.style.display='none';
+}
+function debugLaunch111(row){
+ if(!DEBUG_MENU111||mode!=='title')return;
+ let name='マボ子';try{const normal=JSON.parse(localStorage.getItem('cosplay-rpg-v05'));if(normal?.name)name=String(normal.name).slice(0,6)}catch(e){}
+ debugActive111=true;debugPanel111.hidden=true;debugExit111.hidden=false;hideMessage();closeMenu();
+ state=debugState111(row,name);held=null;walking=null;transition=null;dialogue44=null;portalLock=null;contactLock=null;fieldCamera86=null;traffic=[];mode='game';musicTrackOverride='';maboPose90='seated';maboWalk90=0;maboIntro90=false;boss90.y=6;
+ migrate91();syncQueue104();syncGuards86();syncPrisonGuard98();syncMid84();syncRoom90();
+ [state.x,state.y]=debugSpawn111(state.x,state.y);rx=state.x;ry=state.y;
+ document.querySelector('#titleScreen').style.display='none';document.querySelector('.actions').classList.add('closed');
+ draw();syncBgm(true);startMusic();
+ const id=row[0];
+ if(id==='twins'){twinPending86=true;try{startBattle()}finally{twinPending86=false}}
+ else if(id==='warden')startWarden98();
+ else if(id==='kurapyuka')startBattle();
+ else if(id==='mabo1'||id==='mabo2')startMabo90(id==='mabo2'?2:1);
+ else if(id==='memory')maboMemory90();
+ else if(id==='descent')beginEnding109();
+ else if(['reunion','lodge','credits','fin'].includes(id)){
+  debugEndingOverlay111();
+  if(id==='reunion'){eBusy109=true;endRoof109()}
+  else if(id==='lodge')endAnneArrival109();
+  else if(id==='credits')endCredits109();
+  else {endSetPhase109('roll');endFinish109()}
+ }
+ else if(id==='stage')startStage99();
+}
 
 window.gameBoot96?.finish([wardenField98,document.querySelector('#titleScreen img'),sprite,assets,costumeSprite,npcSheet,interiorSheet,sellerSheet,...pedestrianImages,...Object.values(directionSheets67).map(entry=>entry.im)]);
 </script></html>
