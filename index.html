@@ -1,4 +1,4 @@
-<!doctype html><html lang="ja" class="loading96"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><title>コスイベRPG 出発編 v0.10.114</title><style id="bootStyle96">
+<!doctype html><html lang="ja" class="loading96"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><title>コスイベRPG 出発編 v0.10.116</title><style id="bootStyle96">
 html.loading96,html.loading96 body{background:#000!important}
 html.loading96 main{visibility:hidden!important}
 #boot96{position:fixed;inset:0;z-index:2147483647;background:#000;color:#fff;display:grid;place-items:center;opacity:1;transition:opacity .45s ease;touch-action:none;box-sizing:border-box;font-family:monospace}
@@ -99,7 +99,7 @@ html.loading96 main{visibility:hidden!important}
  window.gameBoot96={mark,finish};
 })();
 </script>
-<audio id="titleAudio100" src="music/title_v80.mp3?v=80" preload="auto" loop hidden></audio><main><header><b>COSPLAY QUEST <small>v0.10.114</small></b><span><span id="place"></span> · <b id="money"></b></span></header><div id="view"><canvas></canvas><div id="choices"></div><div class="actions closed"><button id="act">はなす</button><button id="stats">つよさ</button><button id="equip">そうび</button><button id="items">どうぐ</button><button id="inspect">しらべる</button><button id="settings">せってい</button></div><div id="msg"></div><div id="exposureNotice" hidden></div><div id="battleScreen"><div class="battleHall"></div><div class="battleStatus" id="battleStatus"></div><div id="battleTargetHelp" hidden>ATTACK! の敵をタップで決定 ／ 別の敵をタップで選択</div><div class="battleEnemies" id="battleEnemies"></div><div class="battleName" id="battleName">やっかいカメコが あらわれた！</div><div class="battleCommands" id="battleCommands"><button data-ba="fight">たたかう</button><button data-ba="talk">はなす</button><button data-ba="shoot">さつえい</button><button data-ba="refuse">ことわる</button><button data-ba="item">どうぐ</button><button data-ba="flee">にげる</button></div><div class="battleLog" id="battleLog">やっかいカメコが あらわれた！</div><div class="battleItems" id="battleItems"></div></div><div id="transformScreen" hidden><div class="sparkles"></div><img id="transformPortrait" alt="着替え演出"><p id="transformCaption"></p></div><div id="fade"></div></div><div class="controls"><div class="pad" id="directionPad" role="group" aria-label="移動用十字パッド"><i class="padArm vertical"></i><i class="padArm horizontal"></i><i class="padArrow up"></i><i class="padArrow left"></i><i class="padArrow down"></i><i class="padArrow right"></i><i class="padCenter"></i><i class="stickKnob"></i></div><div class="utility"><button id="openCommands">コマンド</button><button id="backBtn" class="secondary">戻る</button></div></div><div id="titleScreen"><img alt="COSPLAY QUEST" style="width:100%;max-width:480px;max-height:42%;object-fit:contain;image-rendering:auto" src="graphics/asset_01.png"><div class="title-rule"></div><div class="subtitle">新人レイヤーの、はじめての冒険</div><div style="font-family:monospace;font-size:14px;color:#e8d7a5;letter-spacing:1px">Version 0.10.114</div><div class="title-buttons"><button id="start">▶ START</button><button id="continue">　continue</button></div><div class="subtitle">冒険の記録</div></div><div id="nameScreen"><img class="openingPortrait" src="graphics/opening_portrait.png" alt="普段着の主人公"><h2>主人公のコスネームを決めてください</h2><input class="name-input" id="nameInput" maxlength="6" placeholder="コスネーム（6文字まで）" autocomplete="off"><button id="nameOk">このコスネームで冒険する</button><button id="nameBack">タイトルへ</button></div><div id="introScreen"><img class="openingPortrait" src="graphics/opening_portrait.png" alt="普段着の主人公"><div class="logo" style="font-size:26px">旅立ちの朝</div><div id="openingText"></div><button id="introNext">▶ つづける</button></div></main><style id="enemyScaleV1025">
+<audio id="titleAudio100" src="music/title_v80.mp3?v=80" preload="auto" loop hidden></audio><main><header><b>COSPLAY QUEST <small>v0.10.116</small></b><span><span id="place"></span> · <b id="money"></b></span></header><div id="view"><canvas></canvas><div id="choices"></div><div class="actions closed"><button id="act">はなす</button><button id="stats">つよさ</button><button id="equip">そうび</button><button id="items">どうぐ</button><button id="inspect">しらべる</button><button id="settings">せってい</button></div><div id="msg"></div><div id="exposureNotice" hidden></div><div id="battleScreen"><div class="battleHall"></div><div class="battleStatus" id="battleStatus"></div><div id="battleTargetHelp" hidden>ATTACK! の敵をタップで決定 ／ 別の敵をタップで選択</div><div class="battleEnemies" id="battleEnemies"></div><div class="battleName" id="battleName">やっかいカメコが あらわれた！</div><div class="battleCommands" id="battleCommands"><button data-ba="fight">たたかう</button><button data-ba="talk">はなす</button><button data-ba="shoot">さつえい</button><button data-ba="refuse">ことわる</button><button data-ba="item">どうぐ</button><button data-ba="flee">にげる</button></div><div class="battleLog" id="battleLog">やっかいカメコが あらわれた！</div><div class="battleItems" id="battleItems"></div></div><div id="transformScreen" hidden><div class="sparkles"></div><img id="transformPortrait" alt="着替え演出"><p id="transformCaption"></p></div><div id="fade"></div></div><div class="controls"><div class="pad" id="directionPad" role="group" aria-label="移動用十字パッド"><i class="padArm vertical"></i><i class="padArm horizontal"></i><i class="padArrow up"></i><i class="padArrow left"></i><i class="padArrow down"></i><i class="padArrow right"></i><i class="padCenter"></i><i class="stickKnob"></i></div><div class="utility"><button id="openCommands">コマンド</button><button id="backBtn" class="secondary">戻る</button></div></div><div id="titleScreen"><img alt="COSPLAY QUEST" style="width:100%;max-width:480px;max-height:42%;object-fit:contain;image-rendering:auto" src="graphics/asset_01.png"><div class="title-rule"></div><div class="subtitle">新人レイヤーの、はじめての冒険</div><div style="font-family:monospace;font-size:14px;color:#e8d7a5;letter-spacing:1px">Version 0.10.116</div><div class="title-buttons"><button id="start">▶ START</button><button id="continue">　continue</button></div><div class="subtitle">冒険の記録</div></div><div id="nameScreen"><img class="openingPortrait" src="graphics/opening_portrait.png" alt="普段着の主人公"><h2>主人公のコスネームを決めてください</h2><input class="name-input" id="nameInput" maxlength="6" placeholder="コスネーム（6文字まで）" autocomplete="off"><button id="nameOk">このコスネームで冒険する</button><button id="nameBack">タイトルへ</button></div><div id="introScreen"><img class="openingPortrait" src="graphics/opening_portrait.png" alt="普段着の主人公"><div class="logo" style="font-size:26px">旅立ちの朝</div><div id="openingText"></div><button id="introNext">▶ つづける</button></div></main><style id="enemyScaleV1025">
 /* 敵表示領域を下へ移動。上ステータスと下UIの間に収める */
 .battleEnemies{left:1%!important;right:1%!important;top:19%!important;bottom:29%!important;gap:6px!important;align-items:flex-end!important;justify-content:center!important}
 .battleEnemy{flex:none!important;max-height:100%!important}
@@ -4139,7 +4139,7 @@ function endRoof109(){
  const siblings=[stand(6,32,19.6,'guardian'),stand(7,36.8,19.6,'guardian'),sister];
  const crowdPositions=[[29.5,20.5],[39,20.5],[29.3,23],[39,23],[29.8,25.2],[39,25.2],[31.2,26.8],[37.7,26.8],[28.6,18.9],[39,18.3],[32.3,17.9],[37.8,17.6]];
  endCrowdList114=crowdPositions.map(([x,y],i)=>({...stand(i%6,x,y),cheerIndex114:i}));
- people.rooftop=[...siblings,...endCrowdList114];endSetPhase109('reunion');eCaption109.textContent='';eArt109.style.backgroundImage='none';eMsg109.style.display='none';
+ people.rooftop=[...siblings,...endCrowdList114,benchMan115];endSetPhase109('reunion');eCaption109.textContent='';eArt109.style.backgroundImage='none';eMsg109.style.display='none';
  endConfettiStart109();musicTrackOverride='venue';bgm.volume=eFieldVolume110;syncBgm(true);endCrowd109();draw();eFade109.style.opacity='0';
  eDelay110(450,()=>endCrowdWalk114(sister,34.25,19.7,870));
  eDelay110(700,()=>endWalk110([[35,18],[35,19],[35,20],[35,21]],()=>{state.dir='up';fieldCamera86={x:34.5,y:20.1};draw();state.ending109Pending=true;save91();eBusy109=false;
@@ -4252,7 +4252,7 @@ const endOldEncounter109=maybeEncounter;maybeEncounter=function(){if(mode==='end
 const endOldNpcs109=updateNpcs;updateNpcs=function(t){if(mode==='ending109')return;return endOldNpcs109(t)};
 document.addEventListener('visibilitychange',()=>{if(mode!=='ending109'||ePhase109!=='roll'||eFallback109)return;if(document.hidden){ending109Audio.pause()}else{eLast109=performance.now();ending109Audio.play().catch(()=>{eFallback109=true;eElapsed109=ending109Audio.currentTime||0;eLast109=performance.now()})}});
 
-// v0.10.114: developer-only jump menu; never persist a debug adventure.
+// v0.10.116: developer-only jump menu; never persist a debug adventure.
 var debugActive111=false;
 const DEBUG_MENU111=true; // Set false for the public release.
 function writeSave111(value){if(debugActive111)return false;localStorage.setItem('cosplay-rpg-v05',value);return true}
@@ -4377,4 +4377,93 @@ drawPerson=function(n){
  return drawCrowdBefore114(n);
 };
 const battleArtStyle113=document.createElement('style');battleArtStyle113.textContent='#battleEnemies .battleEnemy img,.phase98{image-rendering:auto!important}';document.head.append(battleArtStyle113);
+// v0.10.116 — optional rooftop bench encounter; unrelated to story and combat.
+const roofRest115={toilet:[64,320,160,128],bench:[106,536,76,38]};
+const benchMan115={x:4,y:17,kind:0,role:'benchMan115',stationary49:true,nextMove:Infinity,line:'男「やらないか？」'};
+people.rooftop.push(benchMan115);
+collisionPixels.rooftop.push(roofRest115.toilet,roofRest115.bench);
+const roofBenchImage115=new Image();
+roofBenchImage115.onload=()=>draw();
+roofBenchImage115.src='graphics/roof_benchman116.webp?v=116';
+function roofRestDraw115(){
+ const [x,y,w,h]=roofRest115.toilet;
+ // Visible roof, facade, doors, and planters occupy the same solid footprint.
+ R(x,y,w,h,'#4d656b');R(x+3,y+3,w-6,h-6,'#c7d4d1');
+ R(x+7,y+18,w-14,h-24,'#a5b8b6');
+ R(x+4,y+4,w-8,22,'#657b80');R(x+7,y+5,w-14,4,'#b4c9c6');
+ for(let a=x+12;a<x+w-9;a+=18)R(a,y+11,1,12,'#4d6069');
+ R(x+2,y+25,w-4,5,'#40565f');
+ sign51(x+21,y+33,'公衆トイレ',118);
+ for(const [dx,label,color] of [[15,'男','#4d7696'],[93,'女','#9d6679']]){
+  const a=x+dx,b=y+64;
+  R(a,b,52,59,'#475d64');R(a+3,b+3,46,53,'#e4e8e3');
+  R(a+6,b+6,40,47,color);R(a+10,b+9,32,12,'#c6d8de');
+  R(a+12,b+11,28,2,'#e3efed');R(a+37,b+37,5,3,'#e1d092');
+  R(a+8,b+23,36,15,'#e9e9df');text(label,a+26,b+34,'#263d4b',10);
+  R(a-2,b+56,56,4,'#778c8d');
+ }
+ R(x+73,y+66,14,53,'#859c9c');R(x+76,y+70,8,40,'#bed1ce');
+ // Two recessed planters at the sides, entirely inside the building footprint.
+ for(const a of [x+4,x+w-12]){
+  R(a,y+99,10,23,'#6e6859');R(a+1,y+100,8,6,'#314f37');
+  R(a+1,y+94,8,10,'#528755');R(a+3,y+90,5,8,'#83ab65');
+ }
+}
+const roofRestBase115=rooftop70;
+rooftop70=function(){roofRestBase115();roofRestDraw115()};
+const roofBenchPersonBase115=drawPerson;
+drawPerson=function(n){
+ if(n!==benchMan115)return roofBenchPersonBase115(n);
+ const px=n.x*T+16,py=n.y*T+30,h=68;
+ if(roofBenchImage115.complete&&roofBenchImage115.naturalWidth){
+  const w=h*roofBenchImage115.naturalWidth/roofBenchImage115.naturalHeight;
+  c.save();c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';c.drawImage(roofBenchImage115,px-w/2,py-h,w,h);c.restore();
+ }else{
+  // Keep the object visible while the separately hosted sprite loads.
+  R(px-32,py-34,64,20,'#714c38');R(px-30,py-32,60,5,'#ac764d');R(px-30,py-23,60,6,'#94613c');
+  R(px-28,py-14,56,9,'#835435');R(px-27,py-5,5,5,'#606972');R(px+22,py-5,5,5,'#606972');
+  R(px-12,py-60,24,22,'#e5b58d');R(px-15,py-65,30,10,'#17191e');R(px-13,py-39,26,24,'#85b8e0');R(px-11,py-15,10,12,'#85b8e0');R(px+2,py-15,10,12,'#85b8e0');
+ }
+};
+function nearBench115(){
+ if(state.scene!=='rooftop')return false;
+ const {x,y}=state;
+ // Front and rear walkway, plus accessible ends of the bench.
+ return ((y===18||y===15)&&x>=3&&x<=5)||((x===2||x===6)&&y>=16&&y<=17);
+}
+function toiletApproach115(){return state.scene==='rooftop'&&state.y===14&&state.x>=2&&state.x<=6}
+function benchDialogue115(){
+ if(!actionReady99()||!nearBench115())return false;
+ held=null;startMusic();speakingNpc63=benchMan115;
+ speak44(['男「やらないか？」'],()=>{
+  menuBefore44('どうする？',[
+   ['やる',()=>{closeMenu();speak44(['男「すまない、男以外は帰ってくれないか。」'])}],
+   ['やらない',()=>{closeMenu();speak44(['男「そうか……。」'])}]
+  ]);
+ });
+ return true;
+}
+const benchTalkBase115=talk99;
+talk99=function(){if(benchDialogue115())return;return benchTalkBase115()};
+act=talk99;
+const benchInspectBase115=inspect99;
+inspect99=function(){if(actionReady99()&&toiletApproach115()){held=null;say('公衆トイレだ。');return}return benchInspectBase115()};
+// The gag NPC never triggers a fight; no random encounters in the small rest nook.
+const roofEncounterBase115=maybeEncounter;
+maybeEncounter=function(){if(state.scene==='rooftop'&&state.x>=1&&state.x<=7&&state.y>=9&&state.y<=19)return;return roofEncounterBase115()};
+// Returning old saves from the former empty tiles: move to a nearby accessible tile,
+// without touching stats or any quest flags.
+function relocateRoofRest115(){
+ if(state.scene!=='rooftop'||!Object.values(roofRest115).some(r=>footOverlap63(state.x,state.y,r)))return false;
+ const sx=state.x,sy=state.y;
+ for(let d=1;d<=9;d++)for(let dy=-d;dy<=d;dy++)for(const dx of [...new Set([d-Math.abs(dy),-(d-Math.abs(dy))])]){
+  const x=sx+dx,y=sy+dy;
+  if(x<1||y<1||x>=scenes.rooftop.w-1||y>=scenes.rooftop.h-1||blocked(x,y)||contactAt('rooftop',x,y))continue;
+  state.x=rx=x;state.y=ry=y;walking=null;return true;
+ }
+ return false;
+}
+const roofContinueBase115=document.querySelector('#continue').onclick;
+document.querySelector('#continue').onclick=()=>{roofContinueBase115();if(mode==='game'&&relocateRoofRest115())draw()};
+
 </script></html>
