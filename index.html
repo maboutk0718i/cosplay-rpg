@@ -1,4 +1,4 @@
-<!doctype html><html lang="ja" class="loading96"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><title>コスイベRPG 出発編 v0.10.120</title><style id="bootStyle96">
+<!doctype html><html lang="ja" class="loading96"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><title>コスイベRPG 出発編 v0.10.121</title><style id="bootStyle96">
 html.loading96,html.loading96 body{background:#000!important}
 html.loading96 main{visibility:hidden!important}
 #boot96{position:fixed;inset:0;z-index:2147483647;background:#000;color:#fff;display:grid;place-items:center;opacity:1;transition:opacity .45s ease;touch-action:none;box-sizing:border-box;font-family:monospace}
@@ -99,7 +99,7 @@ html.loading96 main{visibility:hidden!important}
  window.gameBoot96={mark,finish};
 })();
 </script>
-<audio id="titleAudio100" src="music/title_v80.mp3?v=80" preload="auto" loop hidden></audio><main><header><b>COSPLAY QUEST <small>v0.10.120</small></b><span><span id="place"></span> · <b id="money"></b></span></header><div id="view"><canvas></canvas><div id="choices"></div><div class="actions closed"><button id="act">はなす</button><button id="stats">つよさ</button><button id="equip">そうび</button><button id="items">どうぐ</button><button id="inspect">しらべる</button><button id="settings">せってい</button></div><div id="msg"></div><div id="exposureNotice" hidden></div><div id="battleScreen"><div class="battleHall"></div><div class="battleStatus" id="battleStatus"></div><div id="battleTargetHelp" hidden>ATTACK! の敵をタップで決定 ／ 別の敵をタップで選択</div><div class="battleEnemies" id="battleEnemies"></div><div class="battleName" id="battleName">やっかいカメコが あらわれた！</div><div class="battleCommands" id="battleCommands"><button data-ba="fight">たたかう</button><button data-ba="talk">はなす</button><button data-ba="shoot">さつえい</button><button data-ba="refuse">ことわる</button><button data-ba="item">どうぐ</button><button data-ba="flee">にげる</button></div><div class="battleLog" id="battleLog">やっかいカメコが あらわれた！</div><div class="battleItems" id="battleItems"></div></div><div id="transformScreen" hidden><div class="sparkles"></div><img id="transformPortrait" alt="着替え演出"><p id="transformCaption"></p></div><div id="fade"></div></div><div class="controls"><div class="pad" id="directionPad" role="group" aria-label="移動用十字パッド"><i class="padArm vertical"></i><i class="padArm horizontal"></i><i class="padArrow up"></i><i class="padArrow left"></i><i class="padArrow down"></i><i class="padArrow right"></i><i class="padCenter"></i><i class="stickKnob"></i></div><div class="utility"><button id="openCommands">コマンド</button><button id="backBtn" class="secondary">戻る</button></div></div><div id="titleScreen"><img alt="COSPLAY QUEST" style="width:100%;max-width:480px;max-height:42%;object-fit:contain;image-rendering:auto" src="graphics/asset_01.png"><div class="title-rule"></div><div class="subtitle">新人レイヤーの、はじめての冒険</div><div style="font-family:monospace;font-size:14px;color:#e8d7a5;letter-spacing:1px">Version 0.10.120</div><div class="title-buttons"><button id="start">▶ START</button><button id="continue">　continue</button></div><div class="subtitle">冒険の記録</div></div><div id="nameScreen"><img class="openingPortrait" src="graphics/opening_portrait.png" alt="普段着の主人公"><h2>主人公のコスネームを決めてください</h2><input class="name-input" id="nameInput" maxlength="6" placeholder="コスネーム（6文字まで）" autocomplete="off"><button id="nameOk">このコスネームで冒険する</button><button id="nameBack">タイトルへ</button></div><div id="introScreen"><img class="openingPortrait" src="graphics/opening_portrait.png" alt="普段着の主人公"><div class="logo" style="font-size:26px">旅立ちの朝</div><div id="openingText"></div><button id="introNext">▶ つづける</button></div></main><style id="enemyScaleV1025">
+<audio id="titleAudio100" src="music/title_v80.mp3?v=80" preload="auto" loop hidden></audio><main><header><b>COSPLAY QUEST <small>v0.10.121</small></b><span><span id="place"></span> · <b id="money"></b></span></header><div id="view"><canvas></canvas><div id="choices"></div><div class="actions closed"><button id="act">はなす</button><button id="stats">つよさ</button><button id="equip">そうび</button><button id="items">どうぐ</button><button id="inspect">しらべる</button><button id="settings">せってい</button></div><div id="msg"></div><div id="exposureNotice" hidden></div><div id="battleScreen"><div class="battleHall"></div><div class="battleStatus" id="battleStatus"></div><div id="battleTargetHelp" hidden>ATTACK! の敵をタップで決定 ／ 別の敵をタップで選択</div><div class="battleEnemies" id="battleEnemies"></div><div class="battleName" id="battleName">やっかいカメコが あらわれた！</div><div class="battleCommands" id="battleCommands"><button data-ba="fight">たたかう</button><button data-ba="talk">はなす</button><button data-ba="shoot">さつえい</button><button data-ba="refuse">ことわる</button><button data-ba="item">どうぐ</button><button data-ba="flee">にげる</button></div><div class="battleLog" id="battleLog">やっかいカメコが あらわれた！</div><div class="battleItems" id="battleItems"></div></div><div id="transformScreen" hidden><div class="sparkles"></div><img id="transformPortrait" alt="着替え演出"><p id="transformCaption"></p></div><div id="fade"></div></div><div class="controls"><div class="pad" id="directionPad" role="group" aria-label="移動用十字パッド"><i class="padArm vertical"></i><i class="padArm horizontal"></i><i class="padArrow up"></i><i class="padArrow left"></i><i class="padArrow down"></i><i class="padArrow right"></i><i class="padCenter"></i><i class="stickKnob"></i></div><div class="utility"><button id="openCommands">コマンド</button><button id="backBtn" class="secondary">戻る</button></div></div><div id="titleScreen"><img alt="COSPLAY QUEST" style="width:100%;max-width:480px;max-height:42%;object-fit:contain;image-rendering:auto" src="graphics/asset_01.png"><div class="title-rule"></div><div class="subtitle">新人レイヤーの、はじめての冒険</div><div style="font-family:monospace;font-size:14px;color:#e8d7a5;letter-spacing:1px">Version 0.10.121</div><div class="title-buttons"><button id="start">▶ START</button><button id="continue">　continue</button></div><div class="subtitle">冒険の記録</div></div><div id="nameScreen"><img class="openingPortrait" src="graphics/opening_portrait.png" alt="普段着の主人公"><h2>主人公のコスネームを決めてください</h2><input class="name-input" id="nameInput" maxlength="6" placeholder="コスネーム（6文字まで）" autocomplete="off"><button id="nameOk">このコスネームで冒険する</button><button id="nameBack">タイトルへ</button></div><div id="introScreen"><img class="openingPortrait" src="graphics/opening_portrait.png" alt="普段着の主人公"><div class="logo" style="font-size:26px">旅立ちの朝</div><div id="openingText"></div><button id="introNext">▶ つづける</button></div></main><style id="enemyScaleV1025">
 /* 敵表示領域を下へ移動。上ステータスと下UIの間に収める */
 .battleEnemies{left:1%!important;right:1%!important;top:19%!important;bottom:29%!important;gap:6px!important;align-items:flex-end!important;justify-content:center!important}
 .battleEnemy{flex:none!important;max-height:100%!important}
@@ -1584,7 +1584,7 @@ people.rooftop=[
  {x:10,y:11,kind:0,roof75:0}, {x:20,y:13,kind:1,roof75:1},
  {x:25,y:20,kind:2,roof75:2}, {x:7,y:19,kind:3,roof75:3},
  {x:15,y:18,kind:4,roof75:4}, {x:25,y:9,kind:5,roof75:5},
- {x:31,y:18,kind:0,roof75:6,role:'guardian',line:'雷牙「ここから先へは通せん。……妹が、塔の中にいる。マーボに逆らえば、あの子が……。」'},
+ {x:31,y:18,kind:0,roof75:6,role:'guardian',line:'雷牙「ここから先へは通せん。……妹が、塔の中にいる。あのお方に逆らえば、あの子が……。」'},
  {x:37.375,y:18,kind:1,roof75:7,role:'guardian',line:'風牙「俺たちも好きで門を守っているわけじゃない。だが、妹を置いて逃げることはできない……。」'}
 ];
 for(const n of people.rooftop)if(n.roof75<6){n.talks75=roofTalk75[n.roof75];n.talkIndex75=0;Object.defineProperty(n,'line',{get(){const a=this.talks75;return a[(this.talkIndex75++)%a.length]},configurable:true})}
@@ -1658,7 +1658,7 @@ people.towerInner=[{x:35,y:39,kind:0,story77:'sister',role:'captive',line:'ク�
 people.towerMid=[{x:26,y:8,kind:0,story77:'boss',role:'boss',line:'クラピュカ……オパンティーヌ……。'}];if(!state.midDoorOpen)people.towerMid.push({x:26,y:14,kind:9,story77:'door',role:'door',line:'重厚な大扉だ。'});
 const human77={};for(const key of ['npc_kurapyuka','npc_captive']){const im=new Image();im.src=art77[key];im.onload=()=>draw();human77[key]=im}
 const storyDraw77=drawPerson;drawPerson=function(n){if(!n.story77){storyDraw77(n);return}if(n.story77==='door')return;if(n.story77==='boss'&&state.midBossDefeated)return;if(n.story77==='lever'){const x=n.x*T+11,y=n.y*T;R(x,y,12,29,'#273d4a');R(x+3,y+7,5,14,'#bea875');R(x+5,y+2,3,13,'#b84942');return}const im=human77[n.story77==='sister'?'npc_captive':'npc_kurapyuka'];if(!im?.complete||!im.naturalWidth)return;const h=72,w=h*im.naturalWidth/im.naturalHeight;c.drawImage(im,n.x*T+16-w/2,n.y*T+30-h,w,h)};
-function rescue77(){if(state.sisterRescued){say('レバーは開いたままだ。');return}state.sisterRescued=true;state.items.kurapyukaGift=1;say('鉄格子が開いた！\nクラピュカレイヤー「助けてくれて、ありがとう。兄たちも脅されているんです……。」\nお礼に「クラピュカのオパンティーヌ」を受け取った！\n「上の階から聞こえる声……もしかして、これを探しているのかもしれません。」')}
+function rescue77(){if(state.sisterRescued){say('レバーは開いたままだ。');return}state.sisterRescued=true;state.items.kurapyukaGift=1;say('鉄格子が開いた！\nクラピュカレイヤー「助けてくれて、ありがとう。兄たちは私を人質に取られて、あのお方に従わされていたんです……。」\nお礼に「クラピュカのオパンティーヌ」を受け取った！\n「上の階から聞こえる声……もしかして、これを探しているのかもしれません。」')}
 const fieldAct77=act;act=function(){if(mode==='game'&&!walking&&!transition&&!menuOpen){const n=(people[state.scene]||[]).find(n=>near(n.x,n.y));if(n?.story77){held=null;speakingNpc63=n;if(n.story77==='door'){state.midDoorOpen=true;people.towerMid=people.towerMid.filter(p=>p.story77!=='door');say('重厚な大扉を開いた。奥は暗く、不気味な気配が漂っている。');return}if(n.story77==='lever'){rescue77();return}if(n.story77==='sister'){if(state.prisonOpen98&&!state.sisterRescued){rescueSister98();return}say(state.sisterRescued?'クラピュカレイヤー「本当にありがとう。どうか、兄たちにも無事だと伝えてください。」':n.line);return}if(n.story77==='boss'){if(state.midBossDefeated){say('部屋は静まり返っている。');return}speak44(['「……欲しい……欲しい……。\nクラピュカの……オパンティーヌが……。」','「どれほど求めても……この渇きは癒えぬ……！　もう……苦しくてたまらぬのだ……！」','「おおおおおおッ！！\nオパンティーヌを……我にィィィィッ！！」','その瞬間、地獄の底から響くような咆哮とともに、すさまじい怨念があふれ出した！','レイヤーの姿が、不気味にゆがみ始めた……。'],transformBoss77);return}}}fieldAct77()};
 // say() has no reliable callback: use the dialogue pager for the transformation handoff.
 const actWithSay77=act;act=function(){if(mode==='game'&&!walking&&!transition&&!menuOpen){const n=(people[state.scene]||[]).find(n=>near(n.x,n.y));if(n?.story77==='boss'&&!state.midBossDefeated){held=null;speakingNpc63=n;speak44(['「……欲しい……欲しい……。\nクラピュカの……オパンティーヌが……。」','「どれほど求めても……この渇きは癒えぬ……！　もう……苦しくてたまらぬのだ……！」','「おおおおおおッ！！\nオパンティーヌを……我にィィィィッ！！」','その瞬間、地獄の底から響くような咆哮とともに、すさまじい怨念があふれ出した！','レイヤーの姿が、不気味にゆがみ始めた……。'],transformBoss77);return}}actWithSay77()};
@@ -1711,7 +1711,7 @@ const change77=change;const moans77={towerInner:'何やらうめき声が聞こ�
 change=function(scene,x,y,message){change77(scene,x,y,!state.midBossDefeated&&moans77[scene]?moans77[scene]:message)};
 let roarScene77='',roarAt77=0,roarPending77=false;
 const frame77=frame;frame=function(t){frame77(t);if(mode!=='game')return;const active=moans77[state.scene]&&!state.midBossDefeated;if(!active){roarScene77='';roarPending77=false;return}if(roarScene77!==state.scene){roarScene77=state.scene;roarAt77=t;roarPending77=!(transition?.message===moans77[state.scene])}if(t-roarAt77>=180000)roarPending77=true;if(roarPending77&&!transition&&!walking&&!menuOpen&&!dialogue44&&!document.querySelector('#msg').classList.contains('visible')){roarPending77=false;roarAt77=t;say(moans77[state.scene])}};
-for(const n of people.rooftop.filter(n=>n.role==='guardian')){const original=n.line;Object.defineProperty(n,'line',{get(){return state.sisterRescued?(n.roof75===6?'雷牙「妹を助けてくれたのか……！ この恩は忘れん。」':'風牙「妹が無事なら、もうマーボの言いなりにはならない。ありがとう。」'):original},configurable:true})}
+for(const n of people.rooftop.filter(n=>n.role==='guardian')){const original=n.line;Object.defineProperty(n,'line',{get(){return state.sisterRescued?(n.roof75===6?'雷牙「妹を助けてくれたのか……！ この恩は忘れん。」':'風牙「妹が無事なら、もうあのお方の言いなりにはならない。ありがとう。」'):original},configurable:true})}
 hints.towerInner='展示回廊の奥を探索し、幽閉区画の仕掛けを調べよう。';route49.towerInner='塔2階・展示回廊 ／ 奥からうめき声が聞こえる';route49.towerMid='塔3階・迷路 ／ 大扉の奥は暗い封印室';
 // Old saves are moved only when an expanded floor leaves them inside a wall.
 if(layouts73[state.scene]&&!inTowerLayout73(state.scene,state.x,state.y)){const p=state.scene==='towerMid'?[12,18]:state.scene==='towerInner'?[5,28]:state.scene==='towerUpper'?[14,23]:[15,31];state.x=p[0];state.y=p[1];rx=state.x;ry=state.y}
@@ -2194,7 +2194,7 @@ function guardText86(n){
  const left=n.roof75===6;
  if(state.sisterRescued)return left?'雷牙「妹を救ってくれたのか……！ この恩は忘れん。」':'風牙「兄者、これでようやく自由だ……。本当にありがとう！」';
  if(state.twinGateOpen86)return left?'雷牙「頼む。塔の2階にいる妹を助けてくれ。」':'風牙「聖帝マーボは塔の上にいるぞ。気をつけてな。」';
- return left?'雷牙「ここから先へは通さん！ 俺たちには守らなければならない者がいる！」':'風牙「兄者……。すまぬが、我らも引くわけにはいかぬ。」';
+ return left?'雷牙「ここから先へは通さん！ あのお方に逆らえば、妹の身が危ういのだ！」':'風牙「兄者……。妹を守るためにも、俺たちはあのお方に従うしかない……。」';
 }
 for(const n of guardRefs86)Object.defineProperty(n,'line',{get(){return guardText86(n)},configurable:true});
 syncGuards86();
@@ -2255,7 +2255,7 @@ let twinPending86=false;
 function challengeGate86(){
  if(mode!=='game'||state.scene!=='rooftop'||state.twinGateOpen86||walking||transition||menuOpen||dialogue44)return;
  held=null;hideMessage();
- speak44(['雷牙「止まれ！ ここから先は通すわけにはいかん！」','風牙「兄者……どうやら、引き返すつもりはないようだぜ。」','雷牙「ならば、我ら兄弟の力を思い知るがいい！」'],()=>{twinPending86=true;try{startBattle()}finally{twinPending86=false}});
+ speak44(['雷牙「止まれ！ あのお方の命令だ。ここから先は通すわけにはいかん！」','風牙「兄者……どうやら、引き返すつもりはないようだぜ。」','雷牙「ならば、我ら兄弟の力を思い知るがいい！」'],()=>{twinPending86=true;try{startBattle()}finally{twinPending86=false}});
 }
 function gateAct86(){
  if(mode!=='game'||state.scene!=='rooftop'||walking||transition||menuOpen||dialogue44||document.querySelector('#msg').classList.contains('visible'))return false;
@@ -2309,7 +2309,7 @@ closeBattle=function(){
  close86();
  if(won){
   state.twinGateOpen86=false;
-  speak44(['雷牙「……見事な強さだ。このお方なら聖帝マーボを倒せるかもしれぬ……。」','風牙「兄者……妹の救出を、このお方に委ねてみようぜ……。」','雷牙「頼む。どうか、俺たちの妹を救ってくれ！」','風牙「妹は塔の2階に幽閉されている。俺たちに代わって助け出してくれ……！」'],animateGate86);
+  speak44(['雷牙「……見事な強さだ。そなたなら、あのお方を倒せるかもしれぬ……。」','風牙「兄者……妹の救出を、この人に委ねてみようぜ……。」','雷牙「頼む。どうか、俺たちの妹を救ってくれ！」','風牙「妹は塔の2階に幽閉されている。俺たちに代わって助け出してくれ……！」'],animateGate86);
  }
 };
 function gateMetal86(){
@@ -3359,7 +3359,7 @@ let prisonStart98=0;
 drawPrison77=function(){const x=31*T,y=36*T;const f=state.prisonOpen98||state.sisterRescued?1:mode==='prison98'?Math.min(1,(performance.now()-prisonStart98)/1700):0;R(x,y,320,7,'#b99a56');for(let xx=x;xx<x+320;xx+=16){let middle=xx>=35*T&&xx<36*T;const h=middle?Math.round(70*(1-f)):70;if(h>0){R(xx,y+7,4,h,'#35434e');R(xx+1,y+7,1,h,'#9ba7ac')}}for(const dx of [0,128,160,316]){R(x+dx,y+4,4,76,'#927653')}R(x,y+77,128,5,'#182934');R(x+160,y+77,160,5,'#182934');if(f<.99){R(35*T+10,y+36-Math.round(f*30),12,12,'#ba913e');R(35*T+15,y+39-Math.round(f*30),3,5,'#241c14')}};
 function atPrison98(){return state.scene==='towerInner'&&state.y===35&&state.x===35}
 function nearWarden98(){return state.scene==='towerInner'&&state.y===32&&state.x>=34&&state.x<=36&&!state.wardenDefeated98&&!state.sisterRescued}
-function rescueSister98(){if(state.sisterRescued)return;state.sisterRescued=true;state.items.kurapyukaGift=1;save91();speak44(['クラピュカレイヤー「助けてくれて、ありがとう。兄たちも脅されているんです……。」','「私を閉じ込めたのは、同じキャラクターのコスプレをしていたレイヤーです。私の持ち物に執着していて……。」','お礼に「クラピュカのオパンティーヌ」を受け取った！','「上の階から聞こえる声……もしかして、これを探しているのかもしれません。」'],save91)}
+function rescueSister98(){if(state.sisterRescued)return;state.sisterRescued=true;state.items.kurapyukaGift=1;save91();speak44(['クラピュカレイヤー「助けてくれて、ありがとう。兄たちは私を人質に取られて、あのお方に従わされていたんです……。」','「私を閉じ込めたのは、同じキャラクターのコスプレをしていたレイヤーです。私の持ち物に執着していて……。」','お礼に「クラピュカのオパンティーヌ」を受け取った！','「上の階から聞こえる声……もしかして、これを探しているのかもしれません。」'],save91)}
 function usePrisonKey98(){closeMenu();if(!(state.items.prisonKey98>0)||!atPrison98()||state.prisonOpen98||state.sisterRescued){say('ここでは つかえない！');return false}held=null;walking=null;speak44(['幽閉室の鍵を つかった！'],()=>{mode='prison98';prisonStart98=performance.now();gateMetal86();commandBeep();const finish=()=>{if(mode!=='prison98')return;if(performance.now()-prisonStart98<1700){draw();requestAnimationFrame(finish);return}state.prisonOpen98=true;delete state.items.prisonKey98;mode='game';save91();draw();say('鉄格子が開いた！')};requestAnimationFrame(finish)});return true}
 const oldInventory98=inventory;inventory=function(){migrate98();if(!(state.items.prisonKey98>0))return oldInventory98();oldInventory98();const menu=document.querySelector('#choices');for(const btn of menu.querySelectorAll('button'))if(btn.textContent.startsWith('幽閉室の鍵'))btn.onclick=()=>menuBefore44('幽閉室の鍵\n鉄格子の前で使う。',[['つかう',usePrisonKey98],['もどる',inventory]])};
 function wardenIntro98(){if(!nearWarden98()||!fieldReady92())return;held=null;toggleCommandPanel(false);speak44(['ウイグラ獄長「ガッハッハッハッハ！！」','「なんだ貴様……この先の小娘を助けに来たのか？」','「ここは、このウイグラ獄長が預かる幽閉区画だ！」','「あのお方の許しなく、一歩たりとも通すわけにはいかん！」','「どうしても通りたければ、このワシを倒してみるがいい！！」','「我がムチの速さ……貴様の目で見切れるかな！？」'],startWarden98)}
@@ -3925,7 +3925,7 @@ const rumors106=[
 ['rooftop',[[12,14],[19,22],[21,16],[8,19]],{kind:1,line:'参加者「ある人が特定の持ち物を探し続けているらしいよ。相当な執着だって。」'}]
 ];rumors106.forEach(([scene,tiles,n])=>addNpc102(scene,tiles,n));
 function migrateQuest106(){if(state.rescueQuest106===undefined&&(['tower','towerInner','towerMid','towerUpper','towerBoss'].includes(state.scene)||state.twinGateOpen86||state.sisterRescued))state.rescueQuest106=true;if(state.scene==='towerMid'&&!hasGift106()&&state.y<67){state.x=rx=26;state.y=ry=68;state.midDoorOpen=false;syncMid84()}}
-const questLayer107={x:5,y:28,kind:4,npc78:0,stationary49:true,dir67:'down',get line(){return state.midBossDefeated?'レイヤー「あの怪物が……私の仲間だったのね。……最期まで、そばにいてくれてありがとう。」':'レイヤー「どうか、行方が分からなくなった仲間を探して。お願い！」'}};
+const questLayer107={x:5,y:28,kind:4,npc78:0,stationary49:true,dir67:'down',get line(){return state.questReport121?'レイヤー「仲間の最期を見届けてくれて、本当にありがとう。」':state.midBossDefeated?'レイヤー「仲間のこと、何か分かったら教えてね……。」':'レイヤー「どうか、行方が分からなくなった仲間を探して。お願い！」'}};
 let questRunning106=false;
 function startQuest106(){if(questRunning106||state.rescueQuest106||!state.costume||state.scene!=='hall'||!actionReady99())return;questRunning106=true;held=null;walking=null;const dirs=[[0,-1,'down'],[1,0,'left'],[-1,0,'right'],[0,1,'up']];let target=null;for(const [dx,dy,dir]of dirs){const x=state.x+dx,y=state.y+dy;if(!blocked(x,y)&&!contactAt('hall',x,y)){target=[x,y,dir,dx,dy];break}}if(target){const [x,y,dir,dx,dy]=target;questLayer107.dir67=dir;const far=!blocked(x+dx,y+dy)&&!contactAt('hall',x+dx,y+dy);questLayer107.x=far?x+dx:x;questLayer107.y=far?y+dy:y;if(!people.hall.includes(questLayer107))people.hall.push(questLayer107);if(far)questLayer107.walk={x:questLayer107.x,y:questLayer107.y,tx:x,ty:y,start:performance.now()};mode='quest106';setTimeout(()=>{questLayer107.x=x;questLayer107.y=y;questLayer107.walk=null;beginQuest106()},far?370:50)}else beginQuest106()}
 function beginQuest106(){mode='game';if(people.hall.includes(questLayer107))speakingNpc63=questLayer107;speak44(['レイヤー「ねえ、そこのレイヤーさん！ ちょっと待って！」','レイヤー「一緒に来た仲間が、展望塔に向かったきり戻ってこないの。連絡も取れなくて……。」','レイヤー「金髪のウィッグに青い衣装で、大好きなキャラクターのコスプレをしていたの。」','レイヤー「塔には恐ろしいカメコがいるって噂で……。私一人じゃ、とても探しに行けないの。」','レイヤー「お願い！ 行方不明になった仲間を探してくれない？ そして、会場のみんなを苦しめているカメコを止めてほしいの！」','行方不明の仲間を探し、会場の平和を取り戻すため、展望塔へ向かうことになった！'],()=>{state.rescueQuest106=true;questRunning106=false;speakingNpc63=null;save91();draw()})}
@@ -3938,8 +3938,17 @@ function restoreQuestLayer107(){
   Object.assign(questLayer107,{x,y,walk:null,dir67:'down'});people.hall.push(questLayer107);return;
  }
 }
-const oldFrame106=frame;frame=function(t){oldFrame106(t);if(!questRunning106&&state.scene==='hall'&&state.costume&&actionReady99()){if(!state.rescueQuest106)startQuest106();else restoreQuestLayer107()}};
-const oldMove106=move;move=function(d){if(state.scene==='hall'&&state.costume&&!state.rescueQuest106&&!questRunning106&&actionReady99()){startQuest106();return}oldMove106(d)};
+// v121: give the player a short interval after arrival before the mandatory quest approach.
+let questDelayState121=null,questDelayAt121=null;
+function questDelayReady121(now=performance.now()){
+ if(state!==questDelayState121){questDelayState121=state;questDelayAt121=null}
+ if(state.scene!=='hall'||!state.costume||state.rescueQuest106){questDelayAt121=null;return false}
+ if(mode!=='game'||transition||questRunning106)return false;
+ if(questDelayAt121===null){if(actionReady99())questDelayAt121=now;return false}
+ return now-questDelayAt121>=4000&&actionReady99();
+}
+const oldFrame106=frame;frame=function(t){oldFrame106(t);if(questDelayReady121())startQuest106();else if(!questRunning106&&state.scene==='hall'&&state.costume&&state.rescueQuest106&&actionReady99())restoreQuestLayer107()};
+const oldMove106=move;move=function(d){if(questDelayReady121()){startQuest106();return}oldMove106(d)};
 const oldGate106=challengeGate86;challengeGate86=function(){if(!state.rescueQuest106){say('まず1階で仲間を探しているレイヤーに話を聞こう。');return}oldGate106()};
 const oldChange106=change;change=function(scene,x,y,msg){if(scene==='tower'&&state.scene==='rooftop'&&!state.rescueQuest106){say('まず1階で仲間を探しているレイヤーに話を聞こう。');return}oldChange106(scene,x,y,msg)};
 const oldContinue106=document.querySelector('#continue').onclick;document.querySelector('#continue').onclick=()=>{oldContinue106();migrateQuest106();draw()};migrateQuest106();
@@ -4145,8 +4154,9 @@ tuneEnemies107(enemyRules39);
 
 // v0.10.109 — complete ending, independent of battle & field command state.
 const ending109Duration=177.5804;
-const ending109Audio=new Audio('music/ending_roll.mp3?v=110');
-ending109Audio.preload='auto';ending109Audio.loop=false;
+// Reuse the already-unlocked game audio element for the delayed credits on iOS.
+const ending109Audio=bgm;
+const endingTrack121='music/ending_roll.mp3?v=110';
 const ending109=document.createElement('section');ending109.id='ending109';ending109.hidden=true;
 ending109.innerHTML='<div class="endArt109"></div><div class="endConfetti109" aria-hidden="true"></div><div class="endCaption109"></div><div class="endMessage109"></div><div class="endFade109"></div><div class="endRoll109"><div class="endRollArt109"><div class="endRollCast114"></div></div><div class="endRollText109"></div></div><div class="endFin109"><div>Fin</div><small>© 2027 MABOX</small></div>';
 document.querySelector('#view').append(ending109);
@@ -4283,7 +4293,7 @@ function endRoof109(){
  const sister={x:33.8,y:22.2,kind:0,story77:'sister',role:'captive',stationary49:true,nextMove:Infinity};
  const siblings=[stand(6,32,19.6,'guardian'),stand(7,36.8,19.6,'guardian'),sister];
  const crowdPositions=[[29.5,20.5],[39,20.5],[29.3,23],[39,23],[29.8,25.2],[39,25.2],[31.2,26.8],[37.7,26.8],[28.6,18.9],[39,18.3],[32.3,17.9],[37.8,17.6]];
- endCrowdList114=crowdPositions.map(([x,y],i)=>({...stand(i%6,x,y),cheerIndex114:i}));
+ endCrowdList114=crowdPositions.map(([x,y],i)=>i===1?{x,y,kind:questLayer107.kind,npc78:questLayer107.npc78,dir67:'down',stationary49:true,nextMove:Infinity}:{...stand(i%6,x,y),cheerIndex114:i});
  people.rooftop=[...siblings,...endCrowdList114,benchMan115];endSetPhase109('reunion');eCaption109.textContent='';eArt109.style.backgroundImage='none';eMsg109.style.display='none';
  endConfettiStart109();endRestoreMusic118();endPrepareMusic118();musicTrackOverride='venue';syncBgm(true);endCrowd109();draw();eFade109.style.opacity='0';
  eDelay110(450,()=>endCrowdWalk114(sister,34.25,19.7,870));
@@ -4295,7 +4305,8 @@ function endCelebrate109(){
  const targets=[[31,20.9],[38,20.9],[30.6,23],[38,23],[31.8,24.4],[37.4,24.4],[32.6,26],[36.8,26],[30,18.8],[38.6,18.5],[32.5,17.5],[37.5,17.5]];
  endCrowdList114.forEach((n,i)=>eDelay110(i*85,()=>endCrowdWalk114(n,...targets[i],550)));
  endStopCrowd109();endCrowd109();[300,950,1750,2700,3750].forEach(ms=>eDelay110(ms,endFlash114));
- draw();endDialogue109(['「おかえりなさい！ 本当にありがとう！」','「聖帝マーボを倒した勇者だ！」','「これでまた、みんなで安心してコスプレを楽しめるね！」'],()=>{
+ draw();endDialogue109([state.name+'「あなたの仲間から、すまなかったと伝えてほしいって……。」','緑髪のレイヤー「……そうだったんだ。最期まで見届けてくれて、ありがとう。」','「聖帝マーボを倒した勇者だ！」','「これでまた、みんなで安心してコスプレを楽しめるね！」'],()=>{
+  state.questReport121=true;save91();
   if(celebrationPre114.complete&&celebrationPre114.naturalWidth){
    endFadeTo109(()=>{ending109.classList.add('celebrationArt114');eArt109.style.backgroundImage='url("'+celebrationArt114+'")';endDialogue109(['「ありがとう、'+state.name+'！」'],endPeace110)});
   }else endDialogue109(['「ありがとう、'+state.name+'！」'],endPeace110);
@@ -4378,11 +4389,27 @@ function endDays109(){
 const roseScenes110={arrival:'graphics/ending_rose_arrival110.webp',conversation:'graphics/ending_rose_conversation110.webp',handover:'graphics/ending_rose_handover110.webp'};
 const rosePreload110={};for(const [key,url] of Object.entries(roseScenes110)){const im=new Image();im.onerror=()=>{im.failed110=true};im.src=url;rosePreload110[key]=im}
 function showRoseArt110(key){eArt109.style.backgroundSize='contain';eArt109.style.backgroundImage='url("'+(rosePreload110[key].failed110?art90.mabo_memory_9:roseScenes110[key])+'")'}
-function endAnneArrival109(){endSetPhase109('anne');eCaption109.style.top='8%';eCaption109.textContent='山奥の山荘';showRoseArt110('arrival');endDialogue109(['マーボに託されたペンダントを届けるため、ローゼのもとを訪れた。'],()=>endFadeTo109(endRoseConversation110))}
+function endAnneArrival109(){endSetPhase109('anne');endRestoreMusic118();endPrepareMusic118();musicTrackOverride='field';syncBgm(true);eCaption109.style.top='8%';eCaption109.textContent='山奥の山荘';showRoseArt110('arrival');endDialogue109(['マーボに託されたペンダントを届けるため、ローゼのもとを訪れた。'],()=>endFadeTo109(endRoseConversation110))}
 function endRoseConversation110(){eCaption109.textContent='';showRoseArt110('conversation');endDialogue109(['ローゼ「……弟のことで、何かご存じなのですか？」',state.name+'「マーボさんから、あなたに届けてほしいと託されたものがあります。」','ローゼ「……弟が、私に……？」'],()=>endFadeTo109(endRoseHandover110))}
 function endRoseHandover110(){showRoseArt110('handover');endDialogue109([state.name+'は、マーボのペンダントをローゼに手渡した。','ローゼ「……これは……弟の……。」',state.name+'「姉上に、すまなかったと伝えてくれ……そう言っていました。」'],()=>endFadeTo109(endAnne109))}
 
-function endAnne109(){eCaption109.textContent='';eArt109.style.backgroundImage='url("'+(eArtPre109.failed109?art90.mabo_memory_9:eAnne109)+'")';eArt109.style.backgroundSize='contain';state.ending109Pendant=false;save91();endDialogue109(['ローゼ「まだ……こんなものを大切に持っていたのね……。」','ローゼ「ジークを失ったあの日から、あの子もずっと苦しんでいたのでしょうね……。」','ローゼ「私は自分の悲しみばかりで……あの子の悲しみに気づいてあげられなかった……。」','ローゼ「私の……たった一人の弟だったのに……。」','ローゼ「もう一度……三人で笑い合いたかった……。」','ローゼ「ありがとう……。あの子を、最後まで見届けてくれて……。」'],endCredits109)}
+function endAnne109(){eCaption109.textContent='';eArt109.style.backgroundImage='url("'+(eArtPre109.failed109?art90.mabo_memory_9:eAnne109)+'")';eArt109.style.backgroundSize='contain';state.ending109Pendant=false;save91();endDialogue109(['ローゼ「まだ……こんなものを大切に持っていたのね……。」','ローゼ「ジークを失ったあの日から、あの子もずっと苦しんでいたのでしょうね……。」','ローゼ「私は自分の悲しみばかりで……あの子の悲しみに気づいてあげられなかった……。」','ローゼ「私の……たった一人の弟だったのに……。」','ローゼ「もう一度……三人で笑い合いたかった……。」','ローゼ「ありがとう……。あの子を、最後まで見届けてくれて……。」'],endLodgeFade121)}
+// Let the final dialogue and illustration fade together, then reveal the credits from black.
+function endLodgeFade121(){
+ if(mode!=='ending109'||ePhase109!=='anne'||eBusy109)return;
+ eBusy109=true;endStopType109();
+ const fade=3000;
+ eFade109.style.transition='opacity '+fade+'ms linear';eFade109.style.opacity='1';
+ endFadeMusic118(fade,()=>{
+  musicTrackOverride='';endMusicLock118=true;
+  eDelay110(650,()=>{
+   eArt109.style.backgroundImage='none';eMsg109.style.display='none';
+   endMusicLock118=false;endCredits109();
+   // The first credit card already has its own fade-in; do not cover its timing.
+   eFade109.style.transition='none';eFade109.style.opacity='0';
+  });
+ });
+}
 const eCreditData109=[['','COSPLAY<br>QUEST','creditTitle109'],['CREATED &amp; DIRECTED BY','MABOX',''],['STORY &amp; GAME DESIGN','MABOX',''],['DEVELOPMENT &amp; ART SUPPORT','ChatGPT',''],['MUSIC','Gemini',''],['SPECIAL THANKS','ALL COSPLAYERS<br>&amp; PHOTOGRAPHERS','creditLong109'],['AND TO YOU','THANK YOU FOR PLAYING','creditLong109']];
 eRollText109.innerHTML=eCreditData109.map(([role,name,cl])=>'<article>'+(role?'<div class="creditRole109">'+role+'</div>':'')+'<div class="creditName109 '+cl+'">'+name+'</div></article>').join('');
 // Fast, music-synchronised montage: seven short credit cards, twenty-two story images.
@@ -4415,7 +4442,7 @@ function montageFrame112(elapsed,duration,timeline){
  const item=timeline[slot],local=Math.min(item.seconds,position),fade=item.credit!==undefined?.65:.60;
  return {slot,item,local,alpha:Math.max(0,Math.min(1,local/fade,(item.seconds-local)/fade))};
 }
-function endCredits109(){if(ePhase109==='roll')return;bgm.pause();endStopType109();endSetPhase109('roll');eCaption109.textContent='';eBusy109=false;eElapsed109=0;eLast109=performance.now();eFallback109=!musicOn;ePlaying109=false;eArtIndex109=-1;eSlide110=-1;eRollText109.style.opacity='0';eRollArt109.style.opacity='0';eStall109=0;eLastAudio109=0;eMontage112=buildCreditMontage112();eLast109=performance.now();try{ending109Audio.currentTime=0}catch(e){};ending109Audio.volume=1;ending109Audio.loop=false;
+function endCredits109(){if(ePhase109==='roll')return;bgm.pause();endStopType109();endSetPhase109('roll');currentTrack='ending121';ending109Audio.src=endingTrack121;eCaption109.textContent='';eBusy109=false;eElapsed109=0;eLast109=performance.now();eFallback109=!musicOn;ePlaying109=false;eArtIndex109=-1;eSlide110=-1;eRollText109.style.opacity='0';eRollArt109.style.opacity='0';eStall109=0;eLastAudio109=0;eMontage112=buildCreditMontage112();eLast109=performance.now();try{ending109Audio.currentTime=0}catch(e){};ending109Audio.volume=1;ending109Audio.loop=false;
  const run=eRun109;const fallback=()=>{if(run!==eRun109||ePhase109!=='roll')return;eElapsed109=Math.max(eElapsed109,ending109Audio.currentTime||0);eFallback109=true;ePlaying109=false;eLast109=performance.now();ending109Audio.pause()};
  ending109Audio.onended=()=>{if(ePhase109==='roll'&&run===eRun109)endFinish109()};ending109Audio.onerror=fallback;
  if(musicOn){try{const p=ending109Audio.play();if(p?.then)p.then(()=>{if(run!==eRun109||ePhase109!=='roll'||eFallback109){ending109Audio.pause();return}ePlaying109=true},fallback);else ePlaying109=true}catch(e){fallback()}setTimeout(()=>{if(run===eRun109&&ePhase109==='roll'&&!ePlaying109&&!eFallback109)fallback()},7000)}
@@ -4461,7 +4488,7 @@ function beginEnding109(){if(mode==='ending109')return;mode='ending109';eRun109+
 // Guard the pending ending against reloading midway. A completed save remains playable.
 const endOldContinue109=document.querySelector('#continue').onclick;
 document.querySelector('#continue').onclick=()=>{endOldContinue109();if(state.maboDefeated90&&!state.ending109Complete&&(state.ending109Pending||state.scene==='towerBoss')){hideMessage();if(state.ending109Ascended===true)beginEnding109();else maboMemory90()}};
-const endOldSync109=syncBgm;syncBgm=function(force=false){if(mode==='ending109'){if(endMusicLock118)return;if(!['descent','reunion','celebrate','peace'].includes(ePhase109)){bgm.pause();return}}return endOldSync109(force)};
+const endOldSync109=syncBgm;syncBgm=function(force=false){if(mode==='ending109'){if(endMusicLock118)return;if(ePhase109==='roll')return;if(!['descent','reunion','celebrate','peace','anne'].includes(ePhase109)){bgm.pause();return}}return endOldSync109(force)};
 const endOldEncounter109=maybeEncounter;maybeEncounter=function(){if(mode==='ending109'||(state.ending109Complete&&state.scene==='rooftop'))return;return endOldEncounter109()};
 const endOldNpcs109=updateNpcs;updateNpcs=function(t){if(mode==='ending109')return;return endOldNpcs109(t)};
 document.addEventListener('visibilitychange',()=>{if(mode!=='ending109'||ePhase109!=='roll'||eFallback109)return;if(document.hidden){ending109Audio.pause()}else{eLast109=performance.now();ending109Audio.play().catch(()=>{eFallback109=true;eElapsed109=ending109Audio.currentTime||0;eLast109=performance.now()})}});
@@ -4640,11 +4667,7 @@ function roofRestDraw115(){
  // The entrance aligns with the actual crosswalk and the existing street geometry.
  for(let xx=428;xx<500;xx+=14)R(xx,595,8,32,'#efeee4');
  // Stone-edged beds use the same flower sprite as the rest of the city.
- for(const [x,y,bw,bh]of parkFlowerBeds118){
-  R(x+1,y+2,bw,bh,'#52644b30');R(x,y,bw,bh,'#8a9182');
-  R(x+2,y+2,bw-4,bh-4,'#d0ceba');R(x+4,y+4,bw-8,bh-8,'#6c7950');
-  for(let xx=x+4;xx<x+bw-6;xx+=26)asset(9,xx,y+2,Math.min(28,x+bw-xx-3),bh-5);
- }
+ for(const [x,y,bw,bh]of parkFlowerBeds118)plazaPlantArt121(x,y,bw,bh);
  // Trees are rendered in the same depth-sorted layer as people, not on the ground.
  const [x,y,tw,th]=roofRest115.toilet;
  if(roofToilet117.complete&&roofToilet117.naturalWidth){
@@ -4660,6 +4683,7 @@ drawPeople=function(before){
  // Use the tree trunk's ground position so the canopy occludes characters behind it.
  const entries=(people.venueStreet||[]).map(n=>({depth:npcPosition(n).y,paint:()=>drawPerson(n)}));
  for(const [x,y,w,h]of parkTrees118)entries.push({depth:(y+h-30)/T,paint:()=>asset(8,x,y,w,h)});
+ for(const [x,y,w,h]of cityPlanters118)entries.push({depth:(y+h-30)/T,paint:()=>plazaPlantArt121(x,y,w,h)});
  entries.sort((a,b)=>a.depth-b.depth);
  for(const e of entries)if((e.depth<=ry)===before)e.paint();
 };
@@ -4728,21 +4752,42 @@ const cityFountain118=[728,392,88,64];
 const cityBenches118=[[576,456,58,20],[864,456,58,20],[1296,640,62,20]];
 const cityLights118=[[550,408],[968,408],[550,654],[965,654],[1119,200],[1408,654],[302,202]];
 const cityFixtures118=[
- ...cityPlanters118,cityFountain118,...cityBenches118,
+ ...cityPlanters118.map(p=>planterFoot121(...p)),cityFountain118,...cityBenches118,
  ...cityLights118.map(([x,y])=>[x-5,y-6,10,10])
 ];
 collisionPixels.venueStreet.push(...cityFixtures118);
+// v121: plants have a grounded footprint and no picture-frame outline.
+function planterFoot121(x,y,w,h){
+ const depth=h>=64?28:Math.min(h,24);
+ return [x+3,y+h-depth,w-6,depth];
+}
 function plazaPlanter118(x,y,w,h){
- R(x+2,y+4,w,h,'#6d777333');R(x,y,w,h,'#818e8a');
- R(x+2,y+2,w-4,h-4,'#e2e0d4');R(x+5,y+5,w-10,h-10,'#657e4a');
- grass66(x+6,y+6,w-12,h-12);
+ // Only a low, stone-bordered tree bed is drawn on the ground.
+ // Flower sprites already include their own planter, so no double border.
+ if(h<64)return;
+ const [bx,by,bw,bh]=planterFoot121(x,y,w,h);
+ R(bx+3,by+3,bw-2,bh,'#55664b35');
+ R(bx+3,by,bw-6,bh-5,'#999c8a');
+ R(bx,by+3,bw,bh-8,'#999c8a');
+ R(bx+5,by+3,bw-10,bh-9,'#657a48');
+ R(bx+2,by+bh-7,bw-4,6,'#828572');
+ R(bx+4,by+bh-7,bw-8,2,'#c3c1ac');
+ for(let xx=bx+15;xx<bx+bw-5;xx+=18)R(xx,by+bh-5,1,3,'#6f7365');
+}
+function plazaPlantArt121(x,y,w,h){
+ const base=y+h-3;
  if(h>=64){
-  const tw=54,th=66;asset(8,x+(w-tw)/2,y+h-th-5,tw,th);
-  asset(9,x+5,y+h-23,w-10,18);
+  // The canopy rises beyond the low curb; use the original tree proportions.
+  const tw=54,th=66;
+  asset(8,x+(w-tw)/2,base-15-th,tw,th);
+  const fw=Math.min(48,w-10),fh=Math.round(fw*219/285);
+  asset(9,x+(w-fw)/2,base-fh,fw,fh);
  }else{
-  for(let xx=x+7;xx<x+w-8;xx+=24)asset(9,xx,y+4,Math.min(25,x+w-xx-5),h-12);
+  // Preserve aspect ratio and avoid vertical stretching and slivers.
+  const count=Math.max(1,Math.round((w-8)/44)),fw=Math.min(50,Math.floor((w-8)/count)),fh=Math.round(fw*219/285);
+  const start=x+(w-count*fw)/2;
+  for(let k=0;k<count;k++)asset(9,start+k*fw,base-fh,fw,fh);
  }
- R(x+2,y+h-5,w-4,3,'#a2a7a0');
 }
 function plazaBench118(x,y,w,h){
  R(x+3,y+h-4,w-2,5,'#69757345');R(x+3,y+3,4,h-3,'#565e61');R(x+w-7,y+3,4,h-3,'#565e61');
@@ -4946,5 +4991,88 @@ renderBattle=function(){
 const statusStyle120=document.createElement('style');
 statusStyle120.textContent='#battleScreen .enemyStatus120{position:absolute;top:3px;left:50%;transform:translateX(-50%);z-index:3;background:#191321e8;border:1px solid #dcbaf0;border-radius:3px;color:#f3d1ff;padding:2px 4px;white-space:nowrap;font-size:clamp(8px,2vw,11px);pointer-events:none}';
 document.head.append(statusStyle120);
+
+
+// v0.10.121: a low-HP warning on the existing status frame, including demon Mabo.
+function hpDanger121(hp,maxHp){return Number.isFinite(hp)&&Number.isFinite(maxHp)&&maxHp>0&&hp*10<=maxHp*3}
+const hpDangerRender121=renderBattle;
+renderBattle=function(){
+ hpDangerRender121();
+ const screen=document.querySelector('#battleScreen');
+ const danger=!!battle&&hpDanger121(state.hp,state.maxHp);
+ screen.classList.toggle('hpDanger121',danger&&state.hp>0);
+ screen.classList.toggle('hpDead121',!!battle&&state.hp<=0);
+};
+const hpDangerClose121=closeBattle;
+closeBattle=function(...args){
+ document.querySelector('#battleScreen').classList.remove('hpDanger121','hpDead121');
+ return hpDangerClose121.apply(this,args);
+};
+const hpDangerStyle121=document.createElement('style');
+hpDangerStyle121.textContent=`
+#battleScreen.hpDanger121:not([data-demon102="1"]) #battleStatus,
+#battleScreen.hpDanger121[data-demon102="1"] #demonHud104{border-color:#ff9b36!important;box-shadow:0 0 0 1px #ff9b36,inset 0 0 9px #ff9b362b!important}
+#battleScreen.hpDead121:not([data-demon102="1"]) #battleStatus,
+#battleScreen.hpDead121[data-demon102="1"] #demonHud104{border-color:#ef354b!important;box-shadow:0 0 0 1px #ef354b,inset 0 0 9px #ef354b33!important}
+`;
+document.head.append(hpDangerStyle121);
+
+
+// v121: suppress native iOS long-press magnifier on the field only.
+// Keep the existing pointer gesture route and native scrolling in item/menu lists.
+const fieldTouchGuard121=new Set();
+function fieldSurface121(target){
+ return mode==='game'&&target instanceof Element&&
+  (target===document.querySelector('#view')||target.matches('#view > canvas'))&&
+  !touchIsUi(target);
+}
+touchMain.addEventListener('touchstart',e=>{
+ if(!fieldSurface121(e.target)&&!fieldTouchGuard121.size)return;
+ for(const t of e.changedTouches)fieldTouchGuard121.add(t.identifier);
+ if(e.cancelable)e.preventDefault();
+ const focused=document.activeElement;if(focused?.matches('input,textarea,[contenteditable="true"]'))focused.blur();
+ const selected=window.getSelection?.();if(selected&&!selected.isCollapsed)selected.removeAllRanges();
+},{capture:true,passive:false});
+touchMain.addEventListener('touchmove',e=>{
+ if(Array.from(e.changedTouches).some(t=>fieldTouchGuard121.has(t.identifier))&&e.cancelable)e.preventDefault();
+},{capture:true,passive:false});
+for(const ev of ['touchend','touchcancel'])touchMain.addEventListener(ev,e=>{
+ let guarded=false;
+ for(const t of e.changedTouches)if(fieldTouchGuard121.delete(t.identifier))guarded=true;
+ if(guarded&&e.cancelable)e.preventDefault();
+},{capture:true,passive:false});
+for(const ev of ['gesturestart','gesturechange','gestureend','contextmenu','selectstart','dragstart'])touchMain.addEventListener(ev,e=>{
+ if((fieldSurface121(e.target)||fieldTouchGuard121.size)&&e.cancelable)e.preventDefault();
+},{capture:true,passive:false});
+window.addEventListener('blur',()=>fieldTouchGuard121.clear());
+document.addEventListener('visibilitychange',()=>{if(document.hidden)fieldTouchGuard121.clear()});
+const fieldTouchCss121=document.createElement('style');
+fieldTouchCss121.textContent='#view > canvas{touch-action:none!important;-webkit-user-select:none!important;user-select:none!important;-webkit-touch-callout:none!important;-webkit-tap-highlight-color:transparent}';
+document.head.append(fieldTouchCss121);
+
+// v121: optional exploration reward east of the dome and medical-room supplies.
+// Register after the expanded city and rebuilt aid-room layouts are complete.
+const newChests121=[
+ {id:'venueStreet_0',scene:'venueStreet',x:44,y:15,reward:1000},
+ {id:'aid91_0',scene:'aid91',x:3,y:8,reward:'bento'}
+];
+for(const t of newChests121)chests91.push(t);
+// A v120 save may have been made on one of these previously empty tiles.
+function moveOffNewChest121(){
+ if(!newChests121.some(t=>t.scene===state.scene&&t.x===state.x&&t.y===state.y))return false;
+ const sx=state.x,sy=state.y;
+ for(const [dx,dy] of [[-1,0],[0,1],[0,-1],[1,0]]){
+  const x=sx+dx,y=sy+dy;
+  if(blocked(x,y)||contactAt(state.scene,x,y))continue;
+  state.x=rx=x;state.y=ry=y;walking=null;return true;
+ }
+ return false;
+}
+const chestContinue121=document.querySelector('#continue').onclick;
+document.querySelector('#continue').onclick=()=>{
+ chestContinue121();
+ if(mode==='game'&&moveOffNewChest121())draw();
+};
+
 
 </script></html>
